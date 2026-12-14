@@ -1,0 +1,21 @@
+{
+    "schema":  1,
+    "whitelist":  [
+                      "CC13-643A"
+                  ],
+    "config":  {
+                   "version":  "2026-12-14",
+                   "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/2026-12-14/config-2026-12-14.zip",
+                   "sha256":  "97e22ddbc27c02a387c9f49531ee9f105a436b0ab41cab86fdfd2ed6a0651845",
+                   "size":  2750,
+                   "notes":  "内置配置首发：JP-US 精选（实测），含自动测速与选择出口结构",
+                   "mandatory":  false,
+                   "audience":  "all",
+                   "targets":  [
+
+                               ],
+                   "minFrom":  "",
+                   "maxFrom":  ""
+               },
+    "sig":  "TYLm29/Gcj6W1JuGEc7xJRLmfOsYByjerskBxg0KoiWYjvlch2J8ebfeWDavbc0K8jciPdNRtCyoKgef6/UbmhM1BijjBuBC4EMCMFXa9K/LJWHfa4zy3WOkp6x/KbQ8Ds1QFEhBGc+AfpdGuCAaaI6xocX8gvnNnPL/p/m0R6um+RamGJxAXMMXKqA2qsgjy3M4RvF+6QLr0BXbFUZWfjVdPvNrnRpmNqwuHfTsDZgMSHZq8blxW+idVjlZ6lcwbC5+MyTrUsS7BRLHLEWBK7vu9FnXKuaVHKBirtv+BETTIM1+RB4kotpGs981aZFLcsRupjgRV0ak9DGtcS34SQ=="
+}
