@@ -1,7 +1,7 @@
 {
     "schema":  1,
     "whitelist":  [
-                      "CC13-643A"
+
                   ],
     "config":  {
                    "version":  "2026-12-14",
@@ -17,5 +17,9 @@
                    "minFrom":  "",
                    "maxFrom":  ""
                },
-    "sig":  "TYLm29/Gcj6W1JuGEc7xJRLmfOsYByjerskBxg0KoiWYjvlch2J8ebfeWDavbc0K8jciPdNRtCyoKgef6/UbmhM1BijjBuBC4EMCMFXa9K/LJWHfa4zy3WOkp6x/KbQ8Ds1QFEhBGc+AfpdGuCAaaI6xocX8gvnNnPL/p/m0R6um+RamGJxAXMMXKqA2qsgjy3M4RvF+6QLr0BXbFUZWfjVdPvNrnRpmNqwuHfTsDZgMSHZq8blxW+idVjlZ6lcwbC5+MyTrUsS7BRLHLEWBK7vu9FnXKuaVHKBirtv+BETTIM1+RB4kotpGs981aZFLcsRupjgRV0ak9DGtcS34SQ=="
+    "sig":  "VDMU3gbR5qHVCp528LMcPiKzO/WNOCNQ0q/AHCe+NFit7G7m1NVZHHaqJOIZg0Zbt7Cy5YbykaCGcgnXc/2zYQvIvA1x+v6/oh9NUyi+0GeWVR4E0GHlw8drl37ZK06nbvo9LyBo20t5bb0TPN6OTbxA7valaB8McWSrqMANl1klzNr50UIABsqeD1g8BOz34LDZ4bEJRFz5Kya4zY6GtCewjSRJBg+OFVoEFgPvlyllXS4Hi8SuILNDm8SKqytzXHErjfqqPaB56J6ohRQdtTkxpiZ0tNGWT3f0PvGp/CIwZNP/qo4IK0fsLsoS3O5QFn4920d2RL63s4+oWtJOtQ==",
+    "whitelistHash":  [
+
+                      ],
+    "sig2":  "Q1P/eyej1glL6I7kG01IgC5X/vNVWdjGbu54SKG4EdaxJgr1rwWl/gjb9P1vVtozyGK+EMYGIFXpWXvKZPUj7cVw6gr2E+i37h2Y3mydw7kfrHYuQ3F8A+69q3JNPpEOc1lbVinRh8qazyyOenzPttcaByPv1pjihFOHDX5NR1YKBttcLjraICfSRg3GJ11OEYzeS/97jZo/VPjC8OlORtJrCBz6zi/ZW+UXn5sPHWXlMURvN4B6vq8doNN8aQIiqMu8OhQ95ZuIglt8y6PABqgfqpNvVxKBZkROu0f4RH4AKNEk9z3QbtZqFgyYZE2XE+2BtdD9+4hhlhYKi+IpWA=="
 }
