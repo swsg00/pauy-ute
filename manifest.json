@@ -5,11 +5,11 @@
                       "93CA-4F5D"
                   ],
     "config":  {
-                   "version":  "2026-12-18",
-                   "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/2026-12-18/config-2026-12-18.zip",
-                   "sha256":  "dd115ee2972612988be0269542665f27dd73f85a9a386430db9585e05c8cd489",
-                   "size":  3332,
-                   "notes":  "修复同名节点重复：统一节点命名为 原节点名 · 场景 · 提供商",
+                   "version":  "2026-12-18-1",
+                   "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/2026-12-18-1/config-2026-12-18-1.zip",
+                   "sha256":  "9c240de7f34e6c109f967b054f71ed8a3c68763cf0fc4946ab769758f7a62945",
+                   "size":  3144,
+                   "notes":  "统一节点命名：地区 序号 · 场景 · 提供商，去除原始前缀与提供商前缀",
                    "mandatory":  false,
                    "audience":  "all",
                    "targets":  [
@@ -18,10 +18,10 @@
                    "minFrom":  "",
                    "maxFrom":  ""
                },
-    "sig":  "jycO/DTSLyK+nYZhgThUiIz3IN0PZqpugzvWdipcImSMp7WMoinrnrr9ske2or9n8LPRRcjucHOOs+zZf7PjGvgy/oouCOHjEJpFIzY8r4hXn6dzBcfbQIGtDkd9IvPlDo44FjOq9x1HaO/Cu8Zy8jGOmv9/9MBGSTnog/1d/uVEeIp4DjVH/iRPUHdkY4OM7bYzEcM1z+RtrQZWAmhpc+n9xRwAILCqrOWEicDpKTcP1CjV+nQylamj8VHUmphaSmKXRIMvhgRX0PSpo77XBq05RYr1avd8/pwYOWDh8i8yI1ZP59ZTxE6LEg0JS+vGAVHc/kihppmGpPvXpKyV1Q==",
+    "sig":  "OIS9B9I8rKOaESUV78OP8qNltI/p6+UmmwCxGgzqFKuzQIw0r9fOEPymG8iTO5wYTSpacVHVW8ucW2grKaoqkaMkZFTkPgNPlWps522tpVrDq8b9kdZo+KPqiLQrbsySCBUBgKt9lzIkft2S0V5cNwV9+9SUSIiMBzTs3VPF4Kl667Fc8buQmyPamT3Z6kSYZdUMzu63lXMJ2zkb9QEyrG0smglnmlVwQsqk7i9+8d88v+D6u/Ba7H6Rbud7m2ShygJgx11XhXXFdw5N+IxUB4c/BNAtWXWnKC8rMGCGfnbAEgigsj7YRGKVSNBmsdakkDkqoWyLN4272zg3qjS1bg==",
     "whitelistHash":  [
                           "CB1CE88B495FE640",
                           "5684C9C96025C459"
                       ],
-    "sig2":  "oxS4uQT2ZDXm9HaHAsu+kLZGzxD/UfMPq1JrS5bDLA9f93zXDfXpgSuCgxXXMbnKxkV8mV+f0EVTZ3YHTO7qTFzIQObC7HJLeVhFTnZJCwB92wPL03wKaWa+GYecHM+h8tTJBsKlQtzopPtuFQWiQNJQI2JpVgDVgakaEp+REMNOq3yORoGfGC/6KN9O4lMFvxokQPa96foKYN71p1/DISN+oT+n0aL6s1pr50LtIEwIbEWgx8hflLcjR6XTRhx9kkPJPE7Jm19zwLIUL3VURyj9W6vVbYIQXZ1k+qNhgBfe4MgKRyQaeg6p3nF7vSUaQMw4qwcNzZqs9Zyb7J7ksQ=="
+    "sig2":  "sMMOSNFbV5VCNJKS7nDhESIKwVy5MU6dR5qF5Dtqz4cuuEjHLil/TvgLtyx1kwe1I2+0YkRt0UxwQJq2WSv+oxEHq9VYoAqZbDdD/L5q3AHW1zu/sFrdF1GiAMxrwuEeRSSz+2deN6/Y2TYbDT1IK3uEWggjjyk9twdm3PxqIU8pE95pXZpWt2xG/hPkPSwn3j+wklJGzrQEt/LqwR7pYB49coXglojU8ftAEWdvp3WstHDlrfTBTPNFWm4IbTKju72etxnOmx9KrB/gBhyt6ShFEVw4QlaeDTuNcUyAiuvBv1kECcxRN/q3mcKfWnuUA0b3UGCTcAKGMOXxgxmfMQ=="
 }
