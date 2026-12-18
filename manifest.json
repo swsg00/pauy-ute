@@ -5,11 +5,11 @@
                       "93CA-4F5D"
                   ],
     "config":  {
-                   "version":  "2026-12-18-3",
-                   "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/2026-12-18-3/config-2026-12-18-3.zip",
-                   "sha256":  "bd67e5cebe89b997b8592c4f4cbd2af3a6264183c48e81d1c95244ba325ff63a",
-                   "size":  3214,
-                   "notes":  "节点源改为仅启动时刷新一次（运行期间不自动更新，避免频繁更新节点导致断链）",
+                   "version":  "2026-12-18-4",
+                   "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/2026-12-18-4/config-2026-12-18-4.zip",
+                   "sha256":  "2b1dfaba8e90826b3ab1bbf0052ee1cd28781bafc80f28edf0cab5afc368f7dd",
+                   "size":  3567,
+                   "notes":  "配置包补全 data/profile.yaml，内置配置缺失时可自动从服务器恢复",
                    "mandatory":  false,
                    "audience":  "all",
                    "targets":  [
@@ -18,12 +18,12 @@
                    "minFrom":  "",
                    "maxFrom":  ""
                },
-    "sig":  "FpS9FWc4MmReFsQmU0UYbEoZ24YLqAKYgtNP8u6jFNhaXy30JDVhVOfO44JQ/3OXasZgltemvZN7k8IVC+fubIBgasPkpwlRLFg4R3xLcT8h9KHGSGljLTdWCkyENtuQP79PCrA6DoGHjW+YXO92A3DjYH3YEwIG5QHEQX9Nx08VKlE071Qc7h387/vWE4qsSQVojLyy/Lyg6OPVT1YxQPyHFrYphvppZlVyYS/B5SBvxn6jUXZqZBRVFP7NitGUBXcf2cDse/TsIxQYF+oErL3rT0V/lGMGL7zdBDB9VAYZdDCcD0LZzSY3ECA7nQHE+Vbt9C5BkcUGD3t55W3tzQ==",
+    "sig":  "d8fqFMBI1HMxRH5SxvuaFllV4NIBdLu9m/DL3rQUL5dUEj8JfovJqHfNXsjSkeWqEyuv7XIUemmqypqaobF33TIu0xnjg2XbL4FdCBndh9gK4UPJhlS0S59/UDCzrOIjXruYRKRh7mo/IiC+NfP+iPvue9g4g+zQqeJ6+BOZaLaYCLZkAe1HxgzdNrxBPmq7D++0YnAuiY+u6U2S5QRPgP2vGLQYmL4kE9aj1skRUyaGDWfPQf6NtQRTmO1wHKnRJs9MUV30kn1IxYeMZqja2Nbcuzu0N1OWB3yorNyKE0NUPFQf2DAAGbZl966DT0V1d68mAizdcf3NqvvCJ77fnQ==",
     "whitelistHash":  [
                           "CB1CE88B495FE640",
                           "5684C9C96025C459"
                       ],
-    "sig2":  "j3wQfumCnAT0iBe77vai0Bo5+bLS4AoFfUhEg7/ah5sSG5HXZDKDQbGy7pC4knoMiJcxWUV0aGNJMWkjEh5NlCe9BWnQfLrDafcgnvDSa0glFia3jW7piNr6nINy6KFkc07qNEqKFwiu8g9MzTQ01TMiu5ati7NbMnAIzifuc5f5h4K0kahoVeVaOGXA4GbIpjTN+nGisQmhgWwNxgx/vSz7NpEpAkCkxXVg6Hsz3x2zIZNrv4OjLr8X/aFrqiGDIiRhL2NwPCKPBBRs5EQT+Ju14nhpS5okrRHDAD355a1YovhpA6LiHSeEmriLjdFKbif6uUVzat+1doThoQuWqg==",
+    "sig2":  "UPPDup+x+QhSUuh5HEQ91DBRSjzX6vq1Utty9Y9OtnaPIXZEEHm6cAvE3woVdI0i7JIic6h3mwRHN/Ivq4yvsLGcWh4D7y7uA5YC/h5gmNc3fZtr/Fcvqaoyu4UkeZSwQkfgxxHlN9HAkkRU9mjd0R+u2X/nvrlOHQewIB9nj/qPDdVEIQyPgFi02dMQ+o6grfMl8BaMywFpVn/LsGC3lbDuM1wUt3ZvZatsg2C4B85UneT0fPpOqJ+e7ioeMewVeZUOSqgXbuSeMB4rksNE4oKFle8zELhkTuUX4MTKmpmud797HIMC2+zCq/JGCPwxMamHU6AMTCjVftas2hkQUg==",
     "app":  {
                 "version":  "1.8.7-b5",
                 "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b5/ClashParty-1.8.7-b5.zip",
