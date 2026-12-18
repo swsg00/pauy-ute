@@ -5,11 +5,11 @@
                       "93CA-4F5D"
                   ],
     "config":  {
-                   "version":  "2026-12-18-2",
-                   "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/2026-12-18-2/config-2026-12-18-2.zip",
-                   "sha256":  "789deeaa5a9f96fefe8f18e9bf00446ed3b4ba51b24eb5e6c97f075e31c3a1fe",
-                   "size":  3169,
-                   "notes":  "自动组切换阈值调大至 300ms；节点源改用 gh-proxy.org；新增 gh-proxy.org / fastly.jsdelivr.net 直连规则",
+                   "version":  "2026-12-18-3",
+                   "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/2026-12-18-3/config-2026-12-18-3.zip",
+                   "sha256":  "bd67e5cebe89b997b8592c4f4cbd2af3a6264183c48e81d1c95244ba325ff63a",
+                   "size":  3214,
+                   "notes":  "节点源改为仅启动时刷新一次（运行期间不自动更新，避免频繁更新节点导致断链）",
                    "mandatory":  false,
                    "audience":  "all",
                    "targets":  [
@@ -18,18 +18,18 @@
                    "minFrom":  "",
                    "maxFrom":  ""
                },
-    "sig":  "BotWat4FOoWV28t4xEY5wF7Z5k4MGq0DwpQs2rqeGEH0YWBSKxutMm40mlRL19/FN+BpNEmfTi/huDQodtZcEE3WFMXsL5M9sWkNpwrcls4hRPGyAzW0bvqdkHJwHmjBIJeKEbgc7vd7StwLV7vp5O6M+ul5Md7R68MPwxn9lg+HLqBICv+znI7e2eyvef9CrMoATDJRvoYM4eRbs1fSxlP3If87TSd9MyO3u9FQXQejr0j9vmIrJNecD6Flqr1WSGCe5Q97aRV96ZxLoU6z8Os/wv2Aj4bM0EPKlwl65xdYjrKeb8a3Vk0jO2IMxgZx/Q21iMNyDvMoVaN/hWlisg==",
+    "sig":  "FpS9FWc4MmReFsQmU0UYbEoZ24YLqAKYgtNP8u6jFNhaXy30JDVhVOfO44JQ/3OXasZgltemvZN7k8IVC+fubIBgasPkpwlRLFg4R3xLcT8h9KHGSGljLTdWCkyENtuQP79PCrA6DoGHjW+YXO92A3DjYH3YEwIG5QHEQX9Nx08VKlE071Qc7h387/vWE4qsSQVojLyy/Lyg6OPVT1YxQPyHFrYphvppZlVyYS/B5SBvxn6jUXZqZBRVFP7NitGUBXcf2cDse/TsIxQYF+oErL3rT0V/lGMGL7zdBDB9VAYZdDCcD0LZzSY3ECA7nQHE+Vbt9C5BkcUGD3t55W3tzQ==",
     "whitelistHash":  [
                           "CB1CE88B495FE640",
                           "5684C9C96025C459"
                       ],
-    "sig2":  "iYBeeDXboRlzgcvAGPVBL29kc333TmN3nPScnRIzQHuw9SXicm8YhAVBykMFSIFpXYgM5HZghT5dnBkfVM2Agg48humiLftXFZ3xPknvOC4dudmMcFzXvsVJ9xIrbg4g+uyGDbMc82ps9KRKrjMdevNQNO3HtnN8sUfG2uTdrCjaD0axRTSD201Tt4Bo0ZRWqA2v2zezHowqZwT9mJeHf1mQ5po1Ziwkx4Nc/NBqXvysTFFVwUSWavCCaOs4o1YGeqmyfUKOIqT3Y03jg4IFdVJ6dECcU1kDMcNXsRC7hUHQcWto0yWHoP35z2oXWacfBaKegEAE474z8JkHHIU5mA==",
+    "sig2":  "j3wQfumCnAT0iBe77vai0Bo5+bLS4AoFfUhEg7/ah5sSG5HXZDKDQbGy7pC4knoMiJcxWUV0aGNJMWkjEh5NlCe9BWnQfLrDafcgnvDSa0glFia3jW7piNr6nINy6KFkc07qNEqKFwiu8g9MzTQ01TMiu5ati7NbMnAIzifuc5f5h4K0kahoVeVaOGXA4GbIpjTN+nGisQmhgWwNxgx/vSz7NpEpAkCkxXVg6Hsz3x2zIZNrv4OjLr8X/aFrqiGDIiRhL2NwPCKPBBRs5EQT+Ju14nhpS5okrRHDAD355a1YovhpA6LiHSeEmriLjdFKbif6uUVzat+1doThoQuWqg==",
     "app":  {
-                "version":  "1.8.7-b4",
-                "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b4/ClashParty-1.8.7-b4.zip",
-                "sha256":  "de9fa6f55a4c58cddcb136a02e7d2e620f839be5633bd152fb32bd68e186e553",
-                "size":  215767708,
-                "notes":  "清单拉取多镜像回退（gh-proxy.com / gh-proxy.org / fastly.jsdelivr.net）；节点源与自动组切换阈值更新",
+                "version":  "1.8.7-b5",
+                "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b5/ClashParty-1.8.7-b5.zip",
+                "sha256":  "7e02a838fb0699c0332a4fc04b728eb66d9dcfd3bcaab3deab6b684f971814d0",
+                "size":  215768232,
+                "notes":  "节点源仅启动时刷新一次，运行期间不再自动更新；自动组切换阈值 300ms",
                 "mandatory":  false,
                 "audience":  "all",
                 "targets":  [
