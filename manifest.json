@@ -5,11 +5,11 @@
                       "93CA-4F5D"
                   ],
     "config":  {
-                   "version":  "2026-12-18-1",
-                   "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/2026-12-18-1/config-2026-12-18-1.zip",
-                   "sha256":  "9c240de7f34e6c109f967b054f71ed8a3c68763cf0fc4946ab769758f7a62945",
-                   "size":  3144,
-                   "notes":  "统一节点命名：地区 序号 · 场景 · 提供商，去除原始前缀与提供商前缀",
+                   "version":  "2026-12-18-2",
+                   "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/2026-12-18-2/config-2026-12-18-2.zip",
+                   "sha256":  "789deeaa5a9f96fefe8f18e9bf00446ed3b4ba51b24eb5e6c97f075e31c3a1fe",
+                   "size":  3169,
+                   "notes":  "自动组切换阈值调大至 300ms；节点源改用 gh-proxy.org；新增 gh-proxy.org / fastly.jsdelivr.net 直连规则",
                    "mandatory":  false,
                    "audience":  "all",
                    "targets":  [
@@ -18,18 +18,18 @@
                    "minFrom":  "",
                    "maxFrom":  ""
                },
-    "sig":  "TnPvf+l/BJTqvYQ81ZISgSNLtf6KtlfGdtSKvMaQVg+Nk7r2z/3BA2ir98wvHhsjwKvR1yTepDti+WuQ+TbQTcW9r5j188FGqqjykRDOzFGeRakmTVBqTr439piOHjGB98PBENw+3bErId0Arg0FZfKaK6eU7lw+sC1DI0whwf4C/bu9fcrDTwXfX62vhrrrZE5ZJKvwDEpNw1itSuyXRzwG8aRMxJQwiSD0sWtkMSF68YDRUK4AQR1YP+4oMecjgnIBGTX5/FRRSuPu7sQtGn9ae7aP91pDB/VWzC0qN8u+0D7VQs+Evgfwk8DMVN5rvMR97yF/xepVUvBSbV+ftw==",
+    "sig":  "BotWat4FOoWV28t4xEY5wF7Z5k4MGq0DwpQs2rqeGEH0YWBSKxutMm40mlRL19/FN+BpNEmfTi/huDQodtZcEE3WFMXsL5M9sWkNpwrcls4hRPGyAzW0bvqdkHJwHmjBIJeKEbgc7vd7StwLV7vp5O6M+ul5Md7R68MPwxn9lg+HLqBICv+znI7e2eyvef9CrMoATDJRvoYM4eRbs1fSxlP3If87TSd9MyO3u9FQXQejr0j9vmIrJNecD6Flqr1WSGCe5Q97aRV96ZxLoU6z8Os/wv2Aj4bM0EPKlwl65xdYjrKeb8a3Vk0jO2IMxgZx/Q21iMNyDvMoVaN/hWlisg==",
     "whitelistHash":  [
                           "CB1CE88B495FE640",
                           "5684C9C96025C459"
                       ],
-    "sig2":  "tnh4hratmVvE1Lc41PJo1p7WDmTlOU6FKD5a1nPfNl0vJvs++ghRZ8I2C216kJJEZkSpADyW2yNV7SNjBRbHFmnZERli7JSMwjJKotIdUZeERRFTn85jInGROutzMPocUrlxJgR6JABSsxYvhuq6SoDi51ClfvNmyQvFXY7+wDKKMsH7U7S7bJc8sxylf8DYofyITpC/UuBCN3NP+r2TBSzpEQrB0BcY2vtwsyxprG/IJdgjN7KG1Sh+xOnlBNpbctq6I7NmO1qH5Qfrym2lm2fql/ozpYru57I6SsC9zfheN/OqSCIpmPFmXDHK7MHHO3oY72yi9Et7/dcU0+MBug==",
+    "sig2":  "iYBeeDXboRlzgcvAGPVBL29kc333TmN3nPScnRIzQHuw9SXicm8YhAVBykMFSIFpXYgM5HZghT5dnBkfVM2Agg48humiLftXFZ3xPknvOC4dudmMcFzXvsVJ9xIrbg4g+uyGDbMc82ps9KRKrjMdevNQNO3HtnN8sUfG2uTdrCjaD0axRTSD201Tt4Bo0ZRWqA2v2zezHowqZwT9mJeHf1mQ5po1Ziwkx4Nc/NBqXvysTFFVwUSWavCCaOs4o1YGeqmyfUKOIqT3Y03jg4IFdVJ6dECcU1kDMcNXsRC7hUHQcWto0yWHoP35z2oXWacfBaKegEAE474z8JkHHIU5mA==",
     "app":  {
-                "version":  "1.8.7-b3",
-                "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b3/ClashParty-1.8.7-b3.zip",
-                "sha256":  "2219400c4ec984b3d64ffd75e1b53548a3da24eff951414d5d4176adf3914137",
-                "size":  215767648,
-                "notes":  "修复旧客户端不在白名单时不上报飞书；验签与上报本地化，每次启动不在白名单都会上报",
+                "version":  "1.8.7-b4",
+                "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b4/ClashParty-1.8.7-b4.zip",
+                "sha256":  "de9fa6f55a4c58cddcb136a02e7d2e620f839be5633bd152fb32bd68e186e553",
+                "size":  215767708,
+                "notes":  "清单拉取多镜像回退（gh-proxy.com / gh-proxy.org / fastly.jsdelivr.net）；节点源与自动组切换阈值更新",
                 "mandatory":  false,
                 "audience":  "all",
                 "targets":  [
