@@ -18,10 +18,24 @@
                    "minFrom":  "",
                    "maxFrom":  ""
                },
-    "sig":  "NutwppesN72H4g8VcWpQAuPi6sw+BcfccbEnVCSyF0NclhsfGVEWe7VIsEaXmJPr21j39PzDvqiEtyVvRycPAA1NGWr04PSmRAemhGkP0UwdYFnqiUMKu2ji9YZVZsyHAaGC8/+z6b9nvWb1kFRpBk3s6j9l8VaGHnQ8vPdNx2s4Zej9CGqtLqqDrr7DoF48Hu9sVNFnLnautynU1i/p3HgnWdircYfueDi/ucdxUNXlO8fb0e93fwCVZpDTPJRubH4ihF2blvkn+CZ0eYfmblh2JHnoEehRl7KbTLSJm3B4BDdUQGzoe7unX0pNnVATTZ4tK4LU0qzu3h9481az4w==",
+    "sig":  "TnPvf+l/BJTqvYQ81ZISgSNLtf6KtlfGdtSKvMaQVg+Nk7r2z/3BA2ir98wvHhsjwKvR1yTepDti+WuQ+TbQTcW9r5j188FGqqjykRDOzFGeRakmTVBqTr439piOHjGB98PBENw+3bErId0Arg0FZfKaK6eU7lw+sC1DI0whwf4C/bu9fcrDTwXfX62vhrrrZE5ZJKvwDEpNw1itSuyXRzwG8aRMxJQwiSD0sWtkMSF68YDRUK4AQR1YP+4oMecjgnIBGTX5/FRRSuPu7sQtGn9ae7aP91pDB/VWzC0qN8u+0D7VQs+Evgfwk8DMVN5rvMR97yF/xepVUvBSbV+ftw==",
     "whitelistHash":  [
                           "CB1CE88B495FE640",
                           "5684C9C96025C459"
                       ],
-    "sig2":  "sMMOSNFbV5VCNJKS7nDhESIKwVy5MU6dR5qF5Dtqz4cuuEjHLil/TvgLtyx1kwe1I2+0YkRt0UxwQJq2WSv+oxEHq9VYoAqZbDdD/L5q3AHW1zu/sFrdF1GiAMxrwuEeRSSz+2deN6/Y2TYbDT1IK3uEWggjjyk9twdm3PxqIU8pE95pXZpWt2xG/hPkPSwn3j+wklJGzrQEt/LqwR7pYB49coXglojU8ftAEWdvp3WstHDlrfTBTPNFWm4IbTKju72etxnOmx9KrB/gBhyt6ShFEVw4QlaeDTuNcUyAiuvBv1kECcxRN/q3mcKfWnuUA0b3UGCTcAKGMOXxgxmfMQ=="
+    "sig2":  "tnh4hratmVvE1Lc41PJo1p7WDmTlOU6FKD5a1nPfNl0vJvs++ghRZ8I2C216kJJEZkSpADyW2yNV7SNjBRbHFmnZERli7JSMwjJKotIdUZeERRFTn85jInGROutzMPocUrlxJgR6JABSsxYvhuq6SoDi51ClfvNmyQvFXY7+wDKKMsH7U7S7bJc8sxylf8DYofyITpC/UuBCN3NP+r2TBSzpEQrB0BcY2vtwsyxprG/IJdgjN7KG1Sh+xOnlBNpbctq6I7NmO1qH5Qfrym2lm2fql/ozpYru57I6SsC9zfheN/OqSCIpmPFmXDHK7MHHO3oY72yi9Et7/dcU0+MBug==",
+    "app":  {
+                "version":  "1.8.7-b3",
+                "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b3/ClashParty-1.8.7-b3.zip",
+                "sha256":  "2219400c4ec984b3d64ffd75e1b53548a3da24eff951414d5d4176adf3914137",
+                "size":  215767648,
+                "notes":  "修复旧客户端不在白名单时不上报飞书；验签与上报本地化，每次启动不在白名单都会上报",
+                "mandatory":  false,
+                "audience":  "all",
+                "targets":  [
+
+                            ],
+                "minFrom":  "",
+                "maxFrom":  ""
+            }
 }
