@@ -27,3 +27,8 @@ jobs:
           git add -A
           git commit -m "update nodes $(date -u +%Y-%m-%dT%H:%M:%SZ)"
           git push --force "https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git" nodes:nodes
+      - name: Purge jsDelivr cache
+        run: |
+          for f in zhuhaiuk ermaozi nomorewalls; do
+            curl -sS --max-time 20 "https://purge.jsdelivr.net/gh/swsg00/pauy-ute@nodes/$f.yaml" > /dev/null || true
+          done
