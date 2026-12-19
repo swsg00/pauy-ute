@@ -19,19 +19,19 @@
                    "minFrom":  "",
                    "maxFrom":  ""
                },
-    "sig":  "tlMT7mW0JsU31l4S+0R+Itder+XhRHY8GYTsHK355pQwj8BpE/s+VwBxeUZgCNBuL0ifDN6aOn+UI0UKId1Bsh1mXiijz5yBpYhPLDIcUUUmm7ut/PucPznn/FTUeXfAWlwtTj3Amsha4IfhwxXwDdsBt5neZWdQXWBw06yInXTVPRtRlZkyaXa0WyDb080SIKdOvDBHnIhVPxNu+5gifBjL8v+PGHybyPmtExq9GaayDwAtzGBD3hNRTUX9ekl4gllXMhZdwmoUMZyDviWP4ESacDxciP6FaWu9gjofH1IGno/keHHyuyg0AM4GyNm9tDzpv/t8TCMDTNuGLhSuqQ==",
+    "sig":  "e5FVmVHH/pmuCWnieiio9IG++6wWDcCu84XbohaEwnSPEfvZw+Bl5FqqICI76oM0JpknDbWDkBaFt/Mr/eA9N2WFUa4kayEIHNm2gj6YCWU46ciIOtJnZs7TEV1ycCRlCrsVbfUTn5s1OwzVycIorFDwx7GKGW4uaY33entXwNHee6L8/jh7kpTXSinB03qSrBcKhEifQAGVwLqWVvU/3dQq2sclcPdGJ00nHSVbJTQ6zb1f/dafboj54QXEkh//Qo/HB3i88Mh1bdXGdEWyNB7sGp5oXp5Vyujy6p9Qr1Y0Uww62GvCxUGNZmolUFZDW1bkhlGfKpVK+mDI0kXUug==",
     "whitelistHash":  [
                           "CB1CE88B495FE640",
                           "5684C9C96025C459",
                           "86A4F5E94286A019"
                       ],
-    "sig2":  "j/e84FZ3+8xQXWSzzAiwx1vKcS5q8aIApeyeiVNSRnVFUrJb/c2cywMN0aB/yyHKAw4nWI3JS3KutuaTt4xlDT9Oi8IaRViFNRDbNv1Zj2w6uxQkxrhXLkf8DWC4u6FgAhNkn0V+kpXnj6l7k3EzlZfi5eXXdC63mmYyo2vT2KSy6n8Rimj73ltN2EoQRbseNurGrLKAoH8LARg5fhWKUp3hwc4L6XVQqrL0/XDrRCrqhydy23kKfeDEBo3xozDZTTprBK/VsAOKX+ZIGzHKhG6YAWoTMR58MROFlx5sSpKfiJRxVeL2OBE9HaIHvY85R/MIa3ji2T6Y2jmoRoPnlA==",
+    "sig2":  "TTb1+VFysa4mxb5Zqg4fu5UNqTQAfOmoeFguOPH6h/UhXk21TbeeFg0Fjf3BHyk898ZSW/uiOUDRW7FBywwaF0TEBmWprhS+DT5AAElhJRWtwn8/zuxen2BodTSNeVMp8bngDAis0e0+vI1hkJgpxUOt19vzO/5AHipc+TN/yV25EIbCYF4tJaBq51f3vFJvC06WXcnH/zz/E23fEC+1UnBZtUip+Nia+EA43mXFvgx86msdQGW+xWpygf6OqJrS0rvXvlIvLuks09HwqozP+LjXYi9zJvS6wsJ9TDFVRFoGbyoIdYmQP48joi7K9Qw+DzES4NV2rcvhdwXTEjOu5g==",
     "app":  {
-                "version":  "1.8.7-b5",
-                "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b5/ClashParty-1.8.7-b5.zip",
-                "sha256":  "7e02a838fb0699c0332a4fc04b728eb66d9dcfd3bcaab3deab6b684f971814d0",
-                "size":  215768232,
-                "notes":  "节点源仅启动时刷新一次，运行期间不再自动更新；自动组切换阈值 300ms",
+                "version":  "1.8.7-b6",
+                "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b6/ClashParty-1.8.7-b6.zip",
+                "sha256":  "fbcad9186d1fd4ad12c2396df8f344887f137496156ad52a0d1fba1bcb1efbea",
+                "size":  215767932,
+                "notes":  "清单拉取只用实时源（gh-proxy.com/org、raw），移除会返回旧缓存的 jsDelivr 镜像；下载失败自动切换镜像",
                 "mandatory":  false,
                 "audience":  "all",
                 "targets":  [
