@@ -1,0 +1,51 @@
+{
+    "schema":  1,
+    "whitelist":  [
+                      "CC13-643A",
+                      "93CA-4F5D",
+                      "2645-619E",
+                      "CC13-CF11"
+                  ],
+    "config":  {
+                   "version":  "2026-12-18-5",
+                   "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/2026-12-18-5/config-2026-12-18-5.zip",
+                   "sha256":  "d8fcc1ba25018d36a4a3da668203627e3dbed23ad106ff10fa01c3e7bef43aa7",
+                   "size":  3557,
+                   "notes":  "配置包补全 data/profile.yaml（修复中文编码），内置配置缺失时可自动从服务器恢复",
+                   "mandatory":  false,
+                   "audience":  "all",
+                   "targets":  [
+
+                               ],
+                   "minFrom":  "",
+                   "maxFrom":  ""
+               },
+    "sig":  "KntdhPSjEabKiAyjDxe4hRuwrLlyYXEg8u/xbnZK3ceKC2wIyfD3Xjg9JP8TDF7OrSzA26MQCZ+i3RCr8b7omYOjKUhQnusbiT2gD6nD3fZdZleaKYDFGlHAsYRRcrJeJVtBpWK7v5OYaPjxt2zdgHvVEblRHd18QtBVT0rL6XQQAQy0T2XtEUINT5QlZ179qDXb8h30pmkLngI+n2RTqBRKsRDDLBVgN8Tv2ocHN9gLXgmUdwC6TwvGJGwUpiAS1H5jzTBf6GiVSbOMHMbyDu747UR2pG+pWQ8mwqgMfbdOx0mIvKdk/X4YWl+31zRInUcl9fIb36YEyWszuFurlw==",
+    "whitelistHash":  [
+                          "CB1CE88B495FE640",
+                          "5684C9C96025C459",
+                          "86A4F5E94286A019",
+                          "5AAD0A7BD46375DC"
+                      ],
+    "sig2":  "ERRLl44OwMxAayPIXjf7gv0/joyTvqq+nlLkmmyr+wZIuiv9eLWW9gJC46m6pNDOyPDVTNpWtjhK+6DsFXZtR2/u3Bxy1Mo+E62t5g/sW1V4rzcwdV2OLSHM8/4CivoMPuoeJ5DBffpt4yRyedv0bo/VSMDwJc6YhoBtgFMTcuDQdFEilkljuq59hKZ3+hK4zeytTCfJvTJxoOu1Lp3zGnV0kReqebQc2eBMx9CmtF41Om7zbRiUeZtYsLJsCL87Z34oMpdlqrCc3G+uDR83Dd2jhZlfu81fE0vm4r4T8MhszhU5vdloGvGMWBroq5ygFiIo23u25ScvJSjyoRQvlw==",
+    "app":  {
+                "version":  "1.8.7-b6",
+                "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b6/ClashParty-1.8.7-b6.zip",
+                "sha256":  "fbcad9186d1fd4ad12c2396df8f344887f137496156ad52a0d1fba1bcb1efbea",
+                "size":  215767932,
+                "notes":  "清单拉取只用实时源（gh-proxy.com/org、raw），移除会返回旧缓存的 jsDelivr 镜像；下载失败自动切换镜像",
+                "mandatory":  false,
+                "audience":  "all",
+                "targets":  [
+
+                            ],
+                "minFrom":  "",
+                "maxFrom":  ""
+            },
+    "blocklist":  [
+
+                  ],
+    "blocklistHash":  [
+
+                      ]
+}
