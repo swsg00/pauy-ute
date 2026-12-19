@@ -1,0 +1,1698 @@
+proxies:
+- alterId: 0
+  cipher: auto
+  name: 其他 01 · 网站 · nomorewalls
+  network: tcp
+  port: 80
+  server: 127.0.0.53
+  tls: false
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+- alterId: 0
+  cipher: auto
+  name: 其他 02 · 网站 · nomorewalls
+  network: tcp
+  port: 81
+  server: 127.0.0.53
+  tls: false
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+- alterId: 0
+  cipher: auto
+  name: 其他 03 · 网站 · nomorewalls
+  network: tcp
+  port: 82
+  server: 127.0.0.53
+  tls: false
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+- alterId: 0
+  cipher: auto
+  name: 其他 04 · 网站 · nomorewalls
+  network: tcp
+  port: 83
+  server: 127.0.0.53
+  tls: false
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+- alterId: 0
+  cipher: auto
+  name: 其他 05 · 网站 · nomorewalls
+  network: tcp
+  port: 84
+  server: 127.0.0.53
+  tls: false
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+- alterId: 0
+  cipher: auto
+  name: 其他 06 · 网站 · nomorewalls
+  network: tcp
+  port: 85
+  server: 127.0.0.53
+  tls: false
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+- alterId: 0
+  cipher: auto
+  name: 其他 07 · 网站 · nomorewalls
+  network: tcp
+  port: 86
+  server: 127.0.0.53
+  tls: false
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+- alterId: 0
+  cipher: auto
+  name: 其他 08 · 网站 · nomorewalls
+  network: tcp
+  port: 87
+  server: 127.0.0.53
+  tls: false
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+- alterId: 0
+  cipher: auto
+  name: 其他 09 · 网站 · nomorewalls
+  network: tcp
+  port: 88
+  server: 127.0.0.53
+  tls: false
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+- alterId: 0
+  cipher: auto
+  name: 其他 10 · 网站 · nomorewalls
+  network: tcp
+  port: 89
+  server: 127.0.0.53
+  tls: false
+  type: vmess
+  uuid: 88888888-8888-8888-8888-888888888888
+- cipher: chacha20-ietf-poly1305
+  name: 阿尔巴尼亚 01 · 网站 · nomorewalls
+  password: LNc9h/4NA9Q6ZHNeYHoT5X/fR9aoE9KQR1SWhVDHBog=
+  port: 43558
+  server: 130.49.189.158
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 奥地利 01 · 网站 · nomorewalls
+  password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
+  port: 8388
+  server: 152.53.1.57
+  type: ss
+- cipher: aes-256-gcm
+  name: 奥地利 02 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.110.60.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 11 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.18.209
+  type: ss
+- cipher: aes-256-gcm
+  name: 比利时 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 188.191.111.29
+  type: ss
+- cipher: aes-256-gcm
+  name: 保加利亚 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.22.99.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 巴西 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 103.14.27.77
+  type: ss
+- cipher: aes-256-gcm
+  name: 加拿大 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.72
+  type: ss
+- cipher: aes-256-gcm
+  name: 加拿大 02 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.189
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 12 · 网站 · nomorewalls
+  password: cdBIDV42DCwnfIN
+  port: 8118
+  server: 51.79.85.185
+  type: ss
+- cipher: aes-256-gcm
+  name: 加拿大 03 · 网站 · nomorewalls
+  password: zDNVedRFPQexG9v
+  port: 445
+  server: 51.222.12.127
+  type: ss
+- cipher: aes-256-gcm
+  name: 瑞士 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.25
+  type: ss
+- cipher: aes-256-gcm
+  name: 瑞士 02 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.94.213.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 13 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.233.81
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 14 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.171
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 15 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.60
+  type: ss
+- cipher: aes-256-gcm
+  name: 瑞士 03 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 186.190.215.177
+  type: ss
+- cipher: aes-256-gcm
+  name: 瑞士 04 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.127.184.118
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 16 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.166.88.65
+  type: ss
+- cipher: aes-256-gcm
+  name: 瑞士 05 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.166.88.63
+  type: ss
+- cipher: aes-256-gcm
+  name: 捷克 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 152.233.16.130
+  type: ss
+- cipher: aes-256-gcm
+  name: 德国 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.63
+  type: ss
+- cipher: aes-256-gcm
+  name: 德国 02 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.189
+  type: ss
+- cipher: aes-256-gcm
+  name: 德国 03 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.153
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 17 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.36
+  type: ss
+- cipher: aes-256-gcm
+  name: 德国 04 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.190
+  type: ss
+- cipher: aes-256-gcm
+  name: 德国 05 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.108
+  type: ss
+- cipher: aes-256-gcm
+  name: 德国 06 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.171
+  type: ss
+- cipher: aes-256-gcm
+  name: 德国 07 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.154
+  type: ss
+- cipher: aes-256-gcm
+  name: 德国 08 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.208.179.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 德国 09 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.117
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 18 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 152.233.20.225
+  type: ss
+- cipher: aes-256-gcm
+  name: 西班牙 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.45
+  type: ss
+- cipher: aes-256-gcm
+  name: 西班牙 02 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 西班牙 03 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.81
+  type: ss
+- cipher: aes-256-gcm
+  name: 西班牙 04 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 93.177.115.9
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 西班牙 05 · 网站 · nomorewalls
+  password: qItG8SueYQcP
+  port: 443
+  server: 108.181.121.170
+  type: ss
+- cipher: aes-256-gcm
+  name: 芬兰 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 107.149.35.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 芬兰 02 · 网站 · nomorewalls
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  port: 40647
+  server: 213.176.92.148
+  type: ss
+- cipher: aes-256-gcm
+  name: 法国 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.87
+  type: ss
+- cipher: aes-256-gcm
+  name: 法国 02 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.92.58.36
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 19 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.162
+  type: ss
+- cipher: aes-256-gcm
+  name: 法国 03 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.144
+  type: ss
+- cipher: aes-256-gcm
+  name: 法国 04 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.210
+  type: ss
+- cipher: aes-256-gcm
+  name: 法国 05 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.162.152.22
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 20 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.109.228.110
+  type: ss
+- cipher: aes-256-gcm
+  name: 法国 06 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.27
+  type: ss
+- cipher: aes-256-gcm
+  name: 法国 07 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.189.142
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 21 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.175
+  type: ss
+- cipher: aes-256-gcm
+  name: 法国 08 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.17.64.22
+  type: ss
+- cipher: aes-256-gcm
+  name: 英国 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.122.130.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 22 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.134.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 23 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.13
+  type: ss
+- cipher: aes-256-gcm
+  name: 英国 02 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.7.16.30
+  type: ss
+- cipher: aes-256-gcm
+  name: 英国 03 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.149
+  type: ss
+- cipher: aes-256-gcm
+  name: 英国 04 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.7.16.66
+  type: ss
+- cipher: aes-256-gcm
+  name: 英国 05 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 172.99.190.64
+  type: ss
+- cipher: aes-256-gcm
+  name: 英国 06 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.191
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 英国 07 · 网站 · nomorewalls
+  password: n87cM0Lv7Y3T
+  port: 443
+  server: 66.163.117.245
+  type: ss
+- cipher: aes-256-gcm
+  name: 英国 08 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 198.244.201.129
+  type: ss
+- cipher: aes-256-gcm
+  name: 英国 09 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 198.244.202.215
+  type: ss
+- cipher: aes-256-gcm
+  name: 英国 10 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 142.202.51.22
+  type: ss
+- cipher: aes-256-gcm
+  name: 英国 11 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 38.114.120.221
+  type: ss
+- cipher: aes-256-gcm
+  name: 英国 12 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.176.206.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 香港 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.44.9
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 香港 02 · 网站 · nomorewalls
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  port: 3443
+  server: 38.207.142.92
+  type: ss
+- cipher: aes-256-gcm
+  name: 香港 03 · 网站 · nomorewalls
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  port: 10612
+  server: 47.242.116.137
+  type: ss
+- cipher: aes-256-gcm
+  name: 克罗地亚 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.47.142.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 以色列 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.176.255.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 以色列 02 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 79.176.255.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 冰岛 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.199.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 冰岛 02 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.133.192.254
+  type: ss
+- cipher: aes-256-gcm
+  name: 意大利 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 2999
+  server: 202.50.253.108
+  type: ss
+- cipher: aes-256-gcm
+  name: 意大利 02 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.119
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 24 · 网站 · nomorewalls
+  password: itzvpn@321
+  port: 8388
+  server: 57.131.27.21
+  type: ss
+- cipher: aes-256-gcm
+  name: 意大利 03 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.72
+  type: ss
+- cipher: aes-256-gcm
+  name: 意大利 04 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 意大利 05 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.81
+  type: ss
+  udp: true
+- cipher: aes-256-gcm
+  name: 意大利 06 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  type: ss
+- cipher: aes-256-gcm
+  name: 意大利 07 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.99
+  type: ss
+- cipher: aes-256-gcm
+  name: 意大利 08 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.90
+  type: ss
+- cipher: aes-256-gcm
+  name: 意大利 09 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 2999
+  server: 202.50.253.27
+  type: ss
+- cipher: aes-256-gcm
+  name: 意大利 10 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 2999
+  server: 202.50.253.54
+  type: ss
+- cipher: aes-256-gcm
+  name: 意大利 11 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.164.175.81
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 25 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.211.174.60
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本 01 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.209.245.25
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 26 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.216.16.102
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本 02 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.216.9.151
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本 03 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.216.18.167
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本 04 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.216.14.14
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本 05 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.216.17.52
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本 06 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.216.9.154
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本 07 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.216.18.189
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本 08 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.216.9.42
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本 09 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.216.15.30
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 27 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.216.6.19
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 28 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.216.18.170
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本 10 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.211.130.59
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本 11 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.216.6.223
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本 12 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 47.74.17.125
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本 13 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.216.9.217
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本 14 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.216.14.94
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本 15 · 网站 · nomorewalls
+  password: '123456'
+  port: 6666
+  server: 8.216.7.10
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 29 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 47.74.18.249
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本 16 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.209.249.190
+  type: ss
+- cipher: aes-256-gcm
+  name: 日本 17 · 网站 · nomorewalls
+  password: '123456'
+  port: 5555
+  server: 8.209.221.90
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 韩国 01 · 网站 · nomorewalls
+  password: '12242'
+  port: 10099
+  server: 115.161.136.145
+  type: ss
+- cipher: aes-256-gcm
+  name: 摩尔多瓦 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.196.82
+  type: ss
+- cipher: aes-256-gcm
+  name: 摩尔多瓦 02 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.196.73
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 30 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.20.36
+  type: ss
+- cipher: aes-256-gcm
+  name: 马来西亚 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 152.233.3.33
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 31 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 217.217.212.36
+  type: ss
+- cipher: aes-256-gcm
+  name: 荷兰 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 89.222.112.197
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 荷兰 02 · 网站 · nomorewalls
+  password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
+  port: 51628
+  server: 156.67.120.205
+  type: ss
+- cipher: aes-256-gcm
+  name: 荷兰 03 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.241.19.36
+  type: ss
+- cipher: aes-256-gcm
+  name: 荷兰 04 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.241.19.29
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 32 · 网站 · nomorewalls
+  password: iOaIXNsQXVIxwmkY
+  port: 8388
+  server: 140.82.56.38
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 荷兰 05 · 网站 · nomorewalls
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 82.38.31.46
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 荷兰 06 · 网站 · nomorewalls
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 443
+  server: 82.38.31.162
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 其他 33 · 网站 · nomorewalls
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.181
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 荷兰 07 · 网站 · nomorewalls
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.216
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 荷兰 08 · 网站 · nomorewalls
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.207
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 荷兰 09 · 网站 · nomorewalls
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.203
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 荷兰 10 · 网站 · nomorewalls
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 193.29.139.198
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 荷兰 11 · 网站 · nomorewalls
+  password: k1dBOmOB4oqi7Ump37a1bQ
+  port: 8080
+  server: 82.38.31.213
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 荷兰 12 · 网站 · nomorewalls
+  password: oZIoA69Q8yhcQV8ka3Pa3A
+  port: 8080
+  server: 178.83.185.156
+  type: ss
+- cipher: aes-256-gcm
+  name: 新西兰 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.241.36.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 波兰 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.95.224.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 34 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.231.233.146
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 35 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.27
+  type: ss
+- cipher: aes-256-gcm
+  name: 瑞典 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 45.159.13.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 瑞典 02 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 138.199.55.243
+  type: ss
+- cipher: aes-256-gcm
+  name: 新加坡 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.142.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 新加坡 02 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.106.74
+  type: ss
+- cipher: aes-256-gcm
+  name: 新加坡 03 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.74
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 36 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 149.88.107.47
+  type: ss
+- cipher: aes-256-gcm
+  name: 乌克兰 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.94.237.9
+  type: ss
+- cipher: aes-256-gcm
+  name: 美国 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 185.155.103.209
+  type: ss
+- cipher: aes-256-gcm
+  name: 美国 02 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.6.209
+  type: ss
+- cipher: aes-256-gcm
+  name: 美国 03 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.45
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 37 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 68.67.199.225
+  type: ss
+- cipher: aes-256-gcm
+  name: 美国 04 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 40.27.216.27
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 38 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 169.197.141.160
+  type: ss
+- cipher: aes-256-gcm
+  name: 美国 05 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 23.175.145.172
+  type: ss
+- cipher: aes-256-gcm
+  name: 美国 06 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 176.116.35.18
+  type: ss
+- cipher: aes-256-gcm
+  name: 其他 39 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 167.88.61.163
+  type: ss
+- cipher: aes-256-gcm
+  name: 美国 07 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 158.173.4.209
+  type: ss
+- cipher: aes-256-gcm
+  name: 美国 08 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.63
+  type: ss
+- cipher: aes-256-gcm
+  name: 越南 01 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 123.31.38.177
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 南非 01 · 网站 · nomorewalls
+  password: aduB9HGxQHjA2SBMRjkHX6
+  port: 443
+  server: 102.37.156.224
+  type: ss
+- cipher: chacha20-ietf-poly1305
+  name: 南非 02 · 网站 · nomorewalls
+  password: Xsy8Ox4yOV3xLlpxtjzs3X
+  port: 16233
+  server: 102.133.165.160
+  type: ss
+- name: 新加坡 04 · 网站 · nomorewalls
+  network: ws
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  port: 8443
+  server: www.wto.org
+  skip-cert-verify: true
+  sni: jiangjc.pages.dev
+  type: trojan
+  ws-opts:
+    headers:
+      Host: jiangjc.pages.dev
+    path: /
+- alpn:
+  - http/1.1
+  name: 法国 09 · 网站 · nomorewalls
+  network: ws
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  port: 2053
+  server: 159.69.25.32
+  skip-cert-verify: true
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  type: trojan
+  ws-opts:
+    headers:
+      Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+- name: 马来西亚 02 · 网站 · nomorewalls
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+  port: 443
+  server: 47.250.84.25
+  type: trojan
+- name: 台湾 01 · 网站 · nomorewalls
+  network: tcp
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  port: 443
+  server: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+  sni: zhilegelian444.bpca2026.top
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 日本 18 · 网站 · nomorewalls
+  port: 11371
+  server: 82.47.148.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 日本 19 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 82.47.148.33
+  servername: xmfhlpy.com
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alpn:
+  - h2
+  client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: ajv
+  name: 爱沙尼亚 01 · 网站 · nomorewalls
+  network: grpc
+  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
+  port: 443
+  server: 31.77.138.59
+  skip-cert-verify: false
+  sni: fl.global-cdn.org
+  type: trojan
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 比利时 02 · 网站 · nomorewalls
+  port: 11371
+  server: 82.152.192.223
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 巴西 02 · 网站 · nomorewalls
+  port: 1270
+  server: 151.245.115.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 加拿大 04 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.117
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 加拿大 05 · 网站 · nomorewalls
+  port: 11371
+  server: 178.93.212.159
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 加拿大 06 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.216
+  type: ss
+- cipher: aes-256-gcm
+  name: 加拿大 07 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 178.93.212.36
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 瑞士 06 · 网站 · nomorewalls
+  port: 11371
+  server: 178.83.209.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 瑞士 07 · 网站 · nomorewalls
+  port: 11371
+  server: 82.153.233.60
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 瑞士 08 · 网站 · nomorewalls
+  port: 11371
+  server: 82.153.233.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 瑞士 09 · 网站 · nomorewalls
+  port: 1270
+  server: 82.153.233.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 瑞士 10 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.233.27
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 瑞士 11 · 网站 · nomorewalls
+  port: 11371
+  server: 82.153.233.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 德国 10 · 网站 · nomorewalls
+  port: 11371
+  server: 151.242.31.195
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 德国 11 · 网站 · nomorewalls
+  port: 1270
+  server: 185.176.204.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 德国 12 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.242.31.63
+  type: ss
+- cipher: aes-256-gcm
+  name: 德国 13 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.117
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 德国 14 · 网站 · nomorewalls
+  port: 11371
+  server: 64.204.147.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 德国 15 · 网站 · nomorewalls
+  port: 1270
+  server: 64.204.147.242
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 德国 16 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 82.153.62.90
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 德国 17 · 网站 · nomorewalls
+  port: 1270
+  server: 82.153.62.116
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 德国 18 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 64.204.147.99
+  type: ss
+- cipher: aes-256-gcm
+  name: 西班牙 06 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.78.45
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 西班牙 07 · 网站 · nomorewalls
+  port: 11371
+  server: 93.177.115.96
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 西班牙 08 · 网站 · nomorewalls
+  port: 11371
+  server: 93.177.115.60
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 意大利 12 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 2999
+  server: 202.50.253.9
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 意大利 13 · 网站 · nomorewalls
+  port: 1270
+  server: 185.164.175.153
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 意大利 14 · 网站 · nomorewalls
+  port: 1270
+  server: 185.164.175.98
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 意大利 15 · 网站 · nomorewalls
+  port: 11371
+  server: 202.50.253.42
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 意大利 16 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.29
+  type: ss
+- cipher: aes-256-gcm
+  name: 瑞典 03 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 151.247.88.81
+  type: ss
+  udp: true
+- alterId: 0
+  cipher: auto
+  name: 瑞典 04 · 网站 · nomorewalls
+  port: 1270
+  server: 151.247.88.35
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 09 · 网站 · nomorewalls
+  port: 11371
+  server: 82.153.62.178
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 10 · 网站 · nomorewalls
+  port: 11371
+  server: 45.86.51.15
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 11 · 网站 · nomorewalls
+  port: 11371
+  server: 69.33.238.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 12 · 网站 · nomorewalls
+  port: 1270
+  server: 62.169.132.8
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 13 · 网站 · nomorewalls
+  port: 1270
+  server: 76.9.109.53
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 14 · 网站 · nomorewalls
+  port: 11371
+  server: 173.232.182.159
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- cipher: aes-256-gcm
+  name: 美国 15 · 网站 · nomorewalls
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 76.9.109.54
+  type: ss
+- alterId: 0
+  cipher: auto
+  name: 美国 16 · 网站 · nomorewalls
+  port: 11371
+  server: 104.247.222.33
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 17 · 网站 · nomorewalls
+  port: 1270
+  server: 173.232.182.179
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 南非 03 · 网站 · nomorewalls
+  port: 11371
+  server: 217.217.207.6
+  servername: xmfhlpy.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 比利时 03 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 82.152.192.223
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 巴西 03 · 网站 · nomorewalls
+  network: tcp
+  port: 1270
+  server: 151.245.115.8
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 加拿大 08 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 178.93.212.159
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 瑞士 12 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 178.83.209.15
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 瑞士 13 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 82.153.233.60
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 瑞士 14 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 82.153.233.42
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 瑞士 15 · 网站 · nomorewalls
+  network: tcp
+  port: 1270
+  server: 82.153.233.35
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 瑞士 16 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 82.153.233.33
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 德国 19 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 151.242.31.195
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 德国 20 · 网站 · nomorewalls
+  network: tcp
+  port: 1270
+  server: 185.176.204.8
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 德国 21 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 64.204.147.33
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 德国 22 · 网站 · nomorewalls
+  network: tcp
+  port: 1270
+  server: 64.204.147.242
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 德国 23 · 网站 · nomorewalls
+  network: tcp
+  port: 1270
+  server: 82.153.62.116
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 西班牙 09 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 93.177.115.96
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 西班牙 10 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 93.177.115.60
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 意大利 17 · 网站 · nomorewalls
+  network: tcp
+  port: 1270
+  server: 185.164.175.153
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 意大利 18 · 网站 · nomorewalls
+  network: tcp
+  port: 1270
+  server: 185.164.175.98
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 意大利 19 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 202.50.253.42
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 瑞典 05 · 网站 · nomorewalls
+  network: tcp
+  port: 1270
+  server: 151.247.88.35
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 18 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 82.153.62.178
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 19 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 45.86.51.15
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 20 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 69.33.238.33
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 21 · 网站 · nomorewalls
+  network: tcp
+  port: 1270
+  server: 62.169.132.8
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 22 · 网站 · nomorewalls
+  network: tcp
+  port: 1270
+  server: 76.9.109.53
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 23 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 173.232.182.159
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 24 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 104.247.222.33
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 美国 25 · 网站 · nomorewalls
+  network: tcp
+  port: 1270
+  server: 173.232.182.179
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+- alterId: 0
+  cipher: auto
+  name: 南非 04 · 网站 · nomorewalls
+  network: tcp
+  port: 11371
+  server: 217.217.207.6
+  tls: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
