@@ -3,7 +3,8 @@
     "whitelist":  [
                       "CC13-643A",
                       "93CA-4F5D",
-                      "2645-619E"
+                      "2645-619E",
+                      "CC13-CF11"
                   ],
     "config":  {
                    "version":  "2026-12-18-5",
@@ -19,13 +20,14 @@
                    "minFrom":  "",
                    "maxFrom":  ""
                },
-    "sig":  "e5FVmVHH/pmuCWnieiio9IG++6wWDcCu84XbohaEwnSPEfvZw+Bl5FqqICI76oM0JpknDbWDkBaFt/Mr/eA9N2WFUa4kayEIHNm2gj6YCWU46ciIOtJnZs7TEV1ycCRlCrsVbfUTn5s1OwzVycIorFDwx7GKGW4uaY33entXwNHee6L8/jh7kpTXSinB03qSrBcKhEifQAGVwLqWVvU/3dQq2sclcPdGJ00nHSVbJTQ6zb1f/dafboj54QXEkh//Qo/HB3i88Mh1bdXGdEWyNB7sGp5oXp5Vyujy6p9Qr1Y0Uww62GvCxUGNZmolUFZDW1bkhlGfKpVK+mDI0kXUug==",
+    "sig":  "KntdhPSjEabKiAyjDxe4hRuwrLlyYXEg8u/xbnZK3ceKC2wIyfD3Xjg9JP8TDF7OrSzA26MQCZ+i3RCr8b7omYOjKUhQnusbiT2gD6nD3fZdZleaKYDFGlHAsYRRcrJeJVtBpWK7v5OYaPjxt2zdgHvVEblRHd18QtBVT0rL6XQQAQy0T2XtEUINT5QlZ179qDXb8h30pmkLngI+n2RTqBRKsRDDLBVgN8Tv2ocHN9gLXgmUdwC6TwvGJGwUpiAS1H5jzTBf6GiVSbOMHMbyDu747UR2pG+pWQ8mwqgMfbdOx0mIvKdk/X4YWl+31zRInUcl9fIb36YEyWszuFurlw==",
     "whitelistHash":  [
                           "CB1CE88B495FE640",
                           "5684C9C96025C459",
-                          "86A4F5E94286A019"
+                          "86A4F5E94286A019",
+                          "5AAD0A7BD46375DC"
                       ],
-    "sig2":  "TTb1+VFysa4mxb5Zqg4fu5UNqTQAfOmoeFguOPH6h/UhXk21TbeeFg0Fjf3BHyk898ZSW/uiOUDRW7FBywwaF0TEBmWprhS+DT5AAElhJRWtwn8/zuxen2BodTSNeVMp8bngDAis0e0+vI1hkJgpxUOt19vzO/5AHipc+TN/yV25EIbCYF4tJaBq51f3vFJvC06WXcnH/zz/E23fEC+1UnBZtUip+Nia+EA43mXFvgx86msdQGW+xWpygf6OqJrS0rvXvlIvLuks09HwqozP+LjXYi9zJvS6wsJ9TDFVRFoGbyoIdYmQP48joi7K9Qw+DzES4NV2rcvhdwXTEjOu5g==",
+    "sig2":  "ERRLl44OwMxAayPIXjf7gv0/joyTvqq+nlLkmmyr+wZIuiv9eLWW9gJC46m6pNDOyPDVTNpWtjhK+6DsFXZtR2/u3Bxy1Mo+E62t5g/sW1V4rzcwdV2OLSHM8/4CivoMPuoeJ5DBffpt4yRyedv0bo/VSMDwJc6YhoBtgFMTcuDQdFEilkljuq59hKZ3+hK4zeytTCfJvTJxoOu1Lp3zGnV0kReqebQc2eBMx9CmtF41Om7zbRiUeZtYsLJsCL87Z34oMpdlqrCc3G+uDR83Dd2jhZlfu81fE0vm4r4T8MhszhU5vdloGvGMWBroq5ygFiIo23u25ScvJSjyoRQvlw==",
     "app":  {
                 "version":  "1.8.7-b6",
                 "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b6/ClashParty-1.8.7-b6.zip",
