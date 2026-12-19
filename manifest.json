@@ -19,13 +19,13 @@
                    "minFrom":  "",
                    "maxFrom":  ""
                },
-    "sig":  "wYejI8o/VKLjGYm/nH4sUl92PV2rKHRSszUa+Lzkp53p5kfd8GbOxGNgIVQ/owfu0prqpD90IDY8NMvlEYyPHfBe+KEEUBVoohXweiREVK/Px00PnpR8Lu1Etmfwkt/u4hUuKIDZw+aDo6PAT6zG2CEhtM4OjKFb7D5s6I4wsMwqBhSPEVecWMYRvOONAVSRIM6zhrIOYydOmcM3KyF4M7h5WmCtPrlUBUnUyBB/xCvcKF4K+5lxotj7V87flqSXxqB7X0DBlyGBYS4jSPn71lkRQm2g9YLtYYezqAbJ2uJvpHzsFpILXDpKC4zg5urDP8JUyJMMMKbhNWFft/gzYg==",
+    "sig":  "tlMT7mW0JsU31l4S+0R+Itder+XhRHY8GYTsHK355pQwj8BpE/s+VwBxeUZgCNBuL0ifDN6aOn+UI0UKId1Bsh1mXiijz5yBpYhPLDIcUUUmm7ut/PucPznn/FTUeXfAWlwtTj3Amsha4IfhwxXwDdsBt5neZWdQXWBw06yInXTVPRtRlZkyaXa0WyDb080SIKdOvDBHnIhVPxNu+5gifBjL8v+PGHybyPmtExq9GaayDwAtzGBD3hNRTUX9ekl4gllXMhZdwmoUMZyDviWP4ESacDxciP6FaWu9gjofH1IGno/keHHyuyg0AM4GyNm9tDzpv/t8TCMDTNuGLhSuqQ==",
     "whitelistHash":  [
                           "CB1CE88B495FE640",
                           "5684C9C96025C459",
                           "86A4F5E94286A019"
                       ],
-    "sig2":  "m7l+0TMzJCNhlJdmwNL4sbhqw2g9jHdDiyMfhtbtvHMqBJza/k5TOF8g7Tp63pFD0w3W7FGIjt2nA2zjkg1q6YI6+uTg+EoKkV4wYC/2PHVwefEnjd2Z7OMZ23SbaN5L0udpTuazOqj9xwe0btBM5udfeZU0biyb7jcD0E5AUQFSOiVgDXGSr8pdXNMaAm1b9+ZWqyjDeMC/YfmVSPVqTikAlOxfC4ePR2FUVAgSLTCCh1U1hamqYZuEzbp/geQc/9w/Bt9u1e2EKKjl4iuDasK0QEIURE25Ps3kTvHrTGCGYdZA27urmZ1KhZFPqRCligbKtrleeHK4fHIp/cCSKw==",
+    "sig2":  "j/e84FZ3+8xQXWSzzAiwx1vKcS5q8aIApeyeiVNSRnVFUrJb/c2cywMN0aB/yyHKAw4nWI3JS3KutuaTt4xlDT9Oi8IaRViFNRDbNv1Zj2w6uxQkxrhXLkf8DWC4u6FgAhNkn0V+kpXnj6l7k3EzlZfi5eXXdC63mmYyo2vT2KSy6n8Rimj73ltN2EoQRbseNurGrLKAoH8LARg5fhWKUp3hwc4L6XVQqrL0/XDrRCrqhydy23kKfeDEBo3xozDZTTprBK/VsAOKX+ZIGzHKhG6YAWoTMR58MROFlx5sSpKfiJRxVeL2OBE9HaIHvY85R/MIa3ji2T6Y2jmoRoPnlA==",
     "app":  {
                 "version":  "1.8.7-b5",
                 "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b5/ClashParty-1.8.7-b5.zip",
@@ -41,9 +41,9 @@
                 "maxFrom":  ""
             },
     "blocklist":  [
-                      "2645-619E"
+
                   ],
     "blocklistHash":  [
-                          "86A4F5E94286A019"
+
                       ]
 }
