@@ -16,6 +16,12 @@ const SOURCES = {
     url: 'https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.yml',
     scenario: '网站',
   },
+  // 补充源：免费源里加拿大/菲律宾节点很稀少，只抽取这两个地区，避免 1800+ 节点拖慢测速
+  anaer: {
+    url: 'https://raw.githubusercontent.com/anaer/Sub/main/clash.yaml',
+    scenario: '综合',
+    regions: ['加拿大', '菲律宾'],
+  },
 };
 
 // ISO 3166-1 alpha-2 -> 中文地区名（短名）
@@ -244,10 +250,13 @@ function isValidEntry(entry) {
   return true;
 }
 
-function normalizeProvider(text, provider, scenario) {
+function normalizeProvider(text, provider, scenario, regions) {
   const all = parseProxyEntries(text);
   if (!all.length) throw new Error('未解析到任何节点');
-  const entries = all.filter(isValidEntry);
+  let entries = all.filter(isValidEntry);
+  if (Array.isArray(regions) && regions.length) {
+    entries = entries.filter((e) => regions.includes(detectRegion(e.name)));
+  }
   const counters = new Map();
   for (const e of entries) {
     const region = detectRegion(e.name);
@@ -267,7 +276,7 @@ async function main() {
   await fs.mkdir(outDir, { recursive: true });
   for (const [provider, cfg] of Object.entries(SOURCES)) {
     const text = await fetchText(cfg.url);
-    const { text: normalized, kept, dropped } = normalizeProvider(text, provider, cfg.scenario);
+    const { text: normalized, kept, dropped } = normalizeProvider(text, provider, cfg.scenario, cfg.regions);
     await fs.writeFile(path.join(outDir, `${provider}.yaml`), normalized, 'utf8');
     console.log(`${provider}: ${kept} nodes (dropped ${dropped}) -> ${path.join(outDir, provider + '.yaml')}`);
   }
