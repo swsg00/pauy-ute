@@ -20,14 +20,14 @@
                    "minFrom":  "",
                    "maxFrom":  ""
                },
-    "sig":  "VHhyEaVbPrKT8rLE7qaJG3drB81FJ3JyxguCba6PrhPOqfd1us4OHA0adqZ5mVx5ZqOkBrNhrITdwBoiWMvIw8dNY77ubTXGRu4SY05nXUwsilTzKN3S0q1qFf5O1JAzBRplIVjbE8qN/WfXw7f3EYXd/UyE4dbU63naUpiZxggyJ4FMWKgZJYAUN+MUMhou0vpEh42Jq0yX0dHzIetvKMVx6oNCZD7nmk+gFvFwRHs3s1nF6iPA08tTLMDQYOxHyw6RBNEn0Vua3vif4dYbyiVxcgej4D4dsgcBzMQB/vGYV4U7w6PXPluBhP6Yt4WLy24jaktbpQ/EOKdyUMp3ig==",
+    "sig":  "DUcLZaq2tY5Svp1IL3lYLagCaWmlaCE8xtxS5HURquf60vrcRulrotEt+pLYaEUVblyaqergyLnsAsPcaGXHjsMH4ckdJtN0OJssQMVkjEmYHk1L5plItwNIcJ8mUXM/zV3qlE8ZxkNuEstqcpF2MCUcznSG1pw3Fvjic0v6mWiHpb7Rj9qn2yyeLl84VFfNH0pOhMDj0lB2sJLvcBW9w7O90vLKQkoY9Qhx7RecXdAvqo54CQ4yNYqBG8nGk01alz8j8vllXj11oTqRFmRFItVI8Inp4FBKZT6Lev7t/iimmc6ru+PXqNldyP67mqbuUgAnT5OQHOMmwY2bKwRSvg==",
     "whitelistHash":  [
                           "CB1CE88B495FE640",
                           "5684C9C96025C459",
                           "86A4F5E94286A019",
                           "05517965DA2D67F1"
                       ],
-    "sig2":  "rmRDYelzrfB7WH7jxnGyA1YUY5gsRsTsXkZXv2rbSSZHkO9lF3LWJVXfAJPOvGG7uOWudvOvTpk/dUuD1EWQ/u8R1mjf/NCOAMnjfhtL6Iy75XbRgPEBX2aEO9DqEjscWXHGRDr0ntqtU86xVRTKnaJopRbWi9RxjhOeYgUHdkyU8oGjIovIcphZAX1OllRMC2JSFXo2mT3abuYrRpdCMnGwVKEytIVRnrgHEOEDPfpMRbOxKmf6BVUdr5/+4Lvc3abQUh42VUEhGrVrrvJA6++jMVkLXAB55l/oXFuMcNDoWbGJgxdxYTNZXUrrzSsbcb7QjZEQzwoQg4ckuOvwZQ==",
+    "sig2":  "JOvvBOsmwLvnhCjzX5DUp9IMBTpJ+6SGkSBUzSKncjSY80o+dzp/BRDGk7uSU0ZsNhXM9R23JkBq1xH1lGyjyjryD4vvZ4H5P509p2Nz4tK3Y+pFv+08bD0b+OpC2roOD7z/zYAmFUiANNgZP7MG97VnETg/Q3jmqthW9IeITQTCPTPqYxvM57OSWljVFGhJHn/DrwjARt1nt+4q+7BoEcqPrOE4fUcTOln2naKAoN4rqo1R+KAKORxbfugopfZeTXT8CD7oyR0oNCaRgRx2xlCbddyJdYEjlq4pYJU9Uls2Pi2VMEpr5Hiuh8AHHDlzLwGknIe/VhIz3Ywxbw9diQ==",
     "app":  {
                 "version":  "1.8.7-b6",
                 "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b6/ClashParty-1.8.7-b6.zip",
@@ -43,9 +43,11 @@
                 "maxFrom":  ""
             },
     "blocklist":  [
-
+                      "4DDB-D562",
+                      "20F5-E27F"
                   ],
     "blocklistHash":  [
-
+                          "F74AC2A0E05AC7D5",
+                          "BA9B9EA2024934A9"
                       ]
 }
