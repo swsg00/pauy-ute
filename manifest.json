@@ -20,20 +20,20 @@
                    "minFrom":  "",
                    "maxFrom":  ""
                },
-    "sig":  "DUcLZaq2tY5Svp1IL3lYLagCaWmlaCE8xtxS5HURquf60vrcRulrotEt+pLYaEUVblyaqergyLnsAsPcaGXHjsMH4ckdJtN0OJssQMVkjEmYHk1L5plItwNIcJ8mUXM/zV3qlE8ZxkNuEstqcpF2MCUcznSG1pw3Fvjic0v6mWiHpb7Rj9qn2yyeLl84VFfNH0pOhMDj0lB2sJLvcBW9w7O90vLKQkoY9Qhx7RecXdAvqo54CQ4yNYqBG8nGk01alz8j8vllXj11oTqRFmRFItVI8Inp4FBKZT6Lev7t/iimmc6ru+PXqNldyP67mqbuUgAnT5OQHOMmwY2bKwRSvg==",
+    "sig":  "MkgkLqOV26+c65WLtboqjSh2X2iTjQ28iRSymn9i/DD0Vd69b40QDvvBIPflGcFZTQLbLai21CZ/HPDaOWul38CAYvBTlUEX+2AReL64LXEjuSiByDT1jjH1ghffN+gJ1zv+VP0BobDmcBcJTv6x3V8hqd4DjcL+UKGhR2Qfp5YIxdXJ63eIsQ7hthocixsfunYANNSa+sIc/TU9UxMYCHwgUWaAHZyJwaQ7Wpn0yxGynk18KzMN7ApsDnoyolzSMPCRUexy3l0UMz13revUrA6WMSsKOVS6dfSUFyIMTxlNzFVC6HVdh8Yr+ZbKJ9d/rSit9aKjMHGdJwSnEGsxWQ==",
     "whitelistHash":  [
                           "CB1CE88B495FE640",
                           "5684C9C96025C459",
                           "86A4F5E94286A019",
                           "05517965DA2D67F1"
                       ],
-    "sig2":  "JOvvBOsmwLvnhCjzX5DUp9IMBTpJ+6SGkSBUzSKncjSY80o+dzp/BRDGk7uSU0ZsNhXM9R23JkBq1xH1lGyjyjryD4vvZ4H5P509p2Nz4tK3Y+pFv+08bD0b+OpC2roOD7z/zYAmFUiANNgZP7MG97VnETg/Q3jmqthW9IeITQTCPTPqYxvM57OSWljVFGhJHn/DrwjARt1nt+4q+7BoEcqPrOE4fUcTOln2naKAoN4rqo1R+KAKORxbfugopfZeTXT8CD7oyR0oNCaRgRx2xlCbddyJdYEjlq4pYJU9Uls2Pi2VMEpr5Hiuh8AHHDlzLwGknIe/VhIz3Ywxbw9diQ==",
+    "sig2":  "NO20wPt5xlLByFq9HvIE9QmbKCrhYMWBAGXqSCO3/Xor0B9bmyuw2rHNygCROafSqrNzhPc3dLanztR3g32FIt8dW1qkMfrAnd6dhFTqr84B+7qgwfjyuAf2sbjfFyptkd/HdoOAm7P4xEk1z/KLtMhRGDRlMWju4oFFOvLJqDFp0EKApjlaOKmUY5xCOpgdP+gT6q57PkSCmzTVSk14Ao65gD8K22bRJ3Oj4VswMVhOVmiAr4ZZ2aQAJj9aBo5gYM71bnkHNlIUO2Dr5GWXsus+frFC6D8abKkKxJ9c+nZyBABkL4h53Fm9ijFUTuHNmDOAYgOuT9IP/opgdDEJoA==",
     "app":  {
-                "version":  "1.8.7-b6",
-                "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b6/ClashParty-1.8.7-b6.zip",
-                "sha256":  "fbcad9186d1fd4ad12c2396df8f344887f137496156ad52a0d1fba1bcb1efbea",
-                "size":  215767932,
-                "notes":  "清单拉取只用实时源（gh-proxy.com/org、raw），移除会返回旧缓存的 jsDelivr 镜像；下载失败自动切换镜像",
+                "version":  "1.8.7-b7",
+                "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b7/ClashParty-1.8.7-b7.zip",
+                "sha256":  "e4b8b876a0f7d224cb5c76379d734fe548c3635ffeccac9ac04a6b7360ad9e1f",
+                "size":  192301482,
+                "notes":  "主程序本体加入黑白名单检测（直接双击主程序也生效，含RSA验签缓存与120秒/回前台复查，解封后一键恢复）；非白名单默认72小时宽限期，超时未加白自动拦截、加白后自动清零恢复（update.conf 中 NonWhitelistPolicy / NonWhitelistGraceHours 可调）；修复副实例双击误杀主内核关系统代理、启动卡死窗口不出、孤儿mihomo残留、退出卡死、全局mihomo误杀、配置只读EPERM、设备码读取被安全软件拦截导致漂移、屏幕外窗口；包含分组测速与超时隐藏全部修复。",
                 "mandatory":  false,
                 "audience":  "all",
                 "targets":  [
