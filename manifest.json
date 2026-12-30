@@ -18,17 +18,17 @@
     "minFrom": "",
     "maxFrom": ""
   },
-  "sig": "MkgkLqOV26+c65WLtboqjSh2X2iTjQ28iRSymn9i/DD0Vd69b40QDvvBIPflGcFZTQLbLai21CZ/HPDaOWul38CAYvBTlUEX+2AReL64LXEjuSiByDT1jjH1ghffN+gJ1zv+VP0BobDmcBcJTv6x3V8hqd4DjcL+UKGhR2Qfp5YIxdXJ63eIsQ7hthocixsfunYANNSa+sIc/TU9UxMYCHwgUWaAHZyJwaQ7Wpn0yxGynk18KzMN7ApsDnoyolzSMPCRUexy3l0UMz13revUrA6WMSsKOVS6dfSUFyIMTxlNzFVC6HVdh8Yr+ZbKJ9d/rSit9aKjMHGdJwSnEGsxWQ==",
+  "sig": "bm7GAmMkTyAWtCVy3kttHHI3k/aLcuqbliaUQBfZqcypqVgMiV7N8Dlkj8DVPPgIatgfobqywvXVcqEOt4z4hBAMMZcEZa16zBTyX3z+h3DSlFkGan7g/sEv0CxfcTCUEzY+wH2vl7hgCJf7cvzPRriCsvJIhMftHBLOueajXjjfRkfH2t3OfFL9fqDt00/UAQ3ZhbzrTTjNnONY771UU61DNbM59sxwPZL8JmMOTy9BBYr+XPR9/1Rb66VRvLwoK+CM7sDQaqGU69h93lefXRI3C/jSreHCadzKdO8otN6f0CtICOWRWwfl6jn6XGulUa+5BF7CIji/y6fzbUGEfg==",
   "whitelistHash": [
     "CB1CE88B495FE640",
     "5684C9C96025C459",
     "86A4F5E94286A019",
     "05517965DA2D67F1"
   ],
-  "sig2": "NO20wPt5xlLByFq9HvIE9QmbKCrhYMWBAGXqSCO3/Xor0B9bmyuw2rHNygCROafSqrNzhPc3dLanztR3g32FIt8dW1qkMfrAnd6dhFTqr84B+7qgwfjyuAf2sbjfFyptkd/HdoOAm7P4xEk1z/KLtMhRGDRlMWju4oFFOvLJqDFp0EKApjlaOKmUY5xCOpgdP+gT6q57PkSCmzTVSk14Ao65gD8K22bRJ3Oj4VswMVhOVmiAr4ZZ2aQAJj9aBo5gYM71bnkHNlIUO2Dr5GWXsus+frFC6D8abKkKxJ9c+nZyBABkL4h53Fm9ijFUTuHNmDOAYgOuT9IP/opgdDEJoA==",
+  "sig2": "n07qVvJxAMQsgdCvSvSizx0BYfZzm5nJueK1Jaqt0Pr2QsehSOK7xOV2EzxOY2Bfk87BIksbXfhMa5+BHM1Z+5aJHckvkasM6EK4A12lpWCxUCgH7czYX2pCCNNPic/Ke4y2rcgQrIOUT0fInowglYlsP7MSSKXfHK6PWza9g5PnO2lhZ3KfaMCwWAjPYAIeTVKfw+7zJdPgEWh9OSb3sGbG8HUgdSpTM7rurmP8C8sq+Iu1DlLUElJjdLkrOAICooBvh2Wn4Xl4W33y4B8SG0Ce8M88uGGlap/zeI7N/yd5WBEC5EpOHBR/Vdz/+3r897AXk68d+TunULtcmmEOXA==",
   "app": {
     "version": "1.8.7-b7",
-    "url": "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b7/ClashParty-1.8.7-b7.zip",
+    "url": "https://gh-proxy.org/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b7/ClashParty-1.8.7-b7.zip",
     "sha256": "e4b8b876a0f7d224cb5c76379d734fe548c3635ffeccac9ac04a6b7360ad9e1f",
     "size": 192301482,
     "notes": "主程序本体加入黑白名单检测（直接双击主程序也生效，含RSA验签缓存与120秒/回前台复查，解封后一键恢复）；非白名单默认72小时宽限期，超时未加白自动拦截、加白后自动清零恢复（update.conf 中 NonWhitelistPolicy / NonWhitelistGraceHours 可调）；修复副实例双击误杀主内核关系统代理、启动卡死窗口不出、孤儿mihomo残留、退出卡死、全局mihomo误杀、配置只读EPERM、设备码读取被安全软件拦截导致漂移、屏幕外窗口；包含分组测速与超时隐藏全部修复。",
