@@ -1,63 +1,71 @@
 {
-  "schema": 1,
-  "whitelist": [
-    "CC13-643A",
-    "93CA-4F5D",
-    "2645-619E",
-    "AC6C-133A"
-  ],
-  "config": {
-    "version": "2026-12-18-5",
-    "url": "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/2026-12-18-5/config-2026-12-18-5.zip",
-    "sha256": "d8fcc1ba25018d36a4a3da668203627e3dbed23ad106ff10fa01c3e7bef43aa7",
-    "size": 3557,
-    "notes": "配置包补全 data/profile.yaml（修复中文编码），内置配置缺失时可自动从服务器恢复",
-    "mandatory": false,
-    "audience": "all",
-    "targets": [],
-    "minFrom": "",
-    "maxFrom": ""
-  },
-  "sig": "bm7GAmMkTyAWtCVy3kttHHI3k/aLcuqbliaUQBfZqcypqVgMiV7N8Dlkj8DVPPgIatgfobqywvXVcqEOt4z4hBAMMZcEZa16zBTyX3z+h3DSlFkGan7g/sEv0CxfcTCUEzY+wH2vl7hgCJf7cvzPRriCsvJIhMftHBLOueajXjjfRkfH2t3OfFL9fqDt00/UAQ3ZhbzrTTjNnONY771UU61DNbM59sxwPZL8JmMOTy9BBYr+XPR9/1Rb66VRvLwoK+CM7sDQaqGU69h93lefXRI3C/jSreHCadzKdO8otN6f0CtICOWRWwfl6jn6XGulUa+5BF7CIji/y6fzbUGEfg==",
-  "whitelistHash": [
-    "CB1CE88B495FE640",
-    "5684C9C96025C459",
-    "86A4F5E94286A019",
-    "05517965DA2D67F1"
-  ],
-  "sig2": "n07qVvJxAMQsgdCvSvSizx0BYfZzm5nJueK1Jaqt0Pr2QsehSOK7xOV2EzxOY2Bfk87BIksbXfhMa5+BHM1Z+5aJHckvkasM6EK4A12lpWCxUCgH7czYX2pCCNNPic/Ke4y2rcgQrIOUT0fInowglYlsP7MSSKXfHK6PWza9g5PnO2lhZ3KfaMCwWAjPYAIeTVKfw+7zJdPgEWh9OSb3sGbG8HUgdSpTM7rurmP8C8sq+Iu1DlLUElJjdLkrOAICooBvh2Wn4Xl4W33y4B8SG0Ce8M88uGGlap/zeI7N/yd5WBEC5EpOHBR/Vdz/+3r897AXk68d+TunULtcmmEOXA==",
-  "app": {
-    "version": "1.8.7-b7",
-    "url": "https://gh-proxy.org/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b7/ClashParty-1.8.7-b7.zip",
-    "sha256": "e4b8b876a0f7d224cb5c76379d734fe548c3635ffeccac9ac04a6b7360ad9e1f",
-    "size": 192301482,
-    "notes": "主程序本体加入黑白名单检测（直接双击主程序也生效，含RSA验签缓存与120秒/回前台复查，解封后一键恢复）；非白名单默认72小时宽限期，超时未加白自动拦截、加白后自动清零恢复（update.conf 中 NonWhitelistPolicy / NonWhitelistGraceHours 可调）；修复副实例双击误杀主内核关系统代理、启动卡死窗口不出、孤儿mihomo残留、退出卡死、全局mihomo误杀、配置只读EPERM、设备码读取被安全软件拦截导致漂移、屏幕外窗口；包含分组测速与超时隐藏全部修复。",
-    "mandatory": false,
-    "audience": "all",
-    "targets": [],
-    "minFrom": "",
-    "maxFrom": ""
-  },
-  "blocklist": [
-    "4DDB-D562",
-    "20F5-E27F"
-  ],
-  "blocklistHash": [
-    "F74AC2A0E05AC7D5",
-    "BA9B9EA2024934A9"
-  ],
-  "android": {
-    "version": "2.11.28.Meta",
-    "versionCode": 211037,
-    "url": "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/android-2.11.28/ClashMeta-2.11.28-quickmode.apk",
-    "sha256": "dea96919c1cdf3b7e64dd77a4849e8d3ece4c7c2e250cbaa45000d23b20afdd8",
-    "size": 48017566,
-    "notes": "新增安卓在线更新推送：app 启动/回前台自动检查清单 android 专区，后台下载并校验 RSA 独立签名、SHA-256 与安装包证书指纹，随后通过弹窗和系统通知一键覆盖安装（配置不丢失）；非白名单默认 72 小时宽限期，加白后清零恢复。",
-    "mandatory": false,
-    "audience": "all",
-    "targets": [],
-    "minFrom": "",
-    "maxFrom": ""
-  },
-  "sigAndroid": "v89PI/a6byHid+9HSpjZuMhHR8IOu1zPN0zIGMbDuonOncwFkmQ/bt+9QyQJ3fdIq/JmaJM0QIeJlZNJObjuR9/I3ZfAsT10wXsqPGIgyO2zVemQrI3Cw/SBz0v9FhlJ+fomSlHj23D8tmbKHFZPsr/lzJlFn6DGyVAx0YIKFKbvpqZCPhFTmWORZXg6tcnWD/9SnrrABe0l1oh0iyVyXNSUH4VTR+7D1JlvEeuVmFlJ9oP/9dCKYNqq1aYa5RY6jePMTE4sBBxRLyRRia9YwffGJWo9Cr2bFPLKnB4hwmnKUtikyfz6W3PcLuSz0D6dI8E6QVdB2MnWoXKx+Eq5Yg=="
+    "schema":  1,
+    "whitelist":  [
+                      "CC13-643A",
+                      "93CA-4F5D",
+                      "2645-619E",
+                      "AC6C-133A",
+                      "9A60-C0B5"
+                  ],
+    "config":  {
+                   "version":  "2026-12-18-5",
+                   "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/2026-12-18-5/config-2026-12-18-5.zip",
+                   "sha256":  "d8fcc1ba25018d36a4a3da668203627e3dbed23ad106ff10fa01c3e7bef43aa7",
+                   "size":  3557,
+                   "notes":  "配置包补全 data/profile.yaml（修复中文编码），内置配置缺失时可自动从服务器恢复",
+                   "mandatory":  false,
+                   "audience":  "all",
+                   "targets":  [
+
+                               ],
+                   "minFrom":  "",
+                   "maxFrom":  ""
+               },
+    "sig":  "pDcmY56RoCheMoiFhulCkxtKZDtjB4Cjqnu2JtIpWvrfi8Or3DDxWVh7HDLbJVFw8Qf1MMBEH6R9kKEQJLRXpi6Cr6sANFMnKoTglG9kO7/MWRxXYSlnalIhBvNM3/YqqfxDIIQpn5DRNewsifezElYsxizpgQeZMreew2vu/N6S5pPPcF/IVZBaP2S6KTZ9VxCBIoQSUXuPHM27NxspTRvSd5bOv0V88DZd9aOXWS/QojtimCeZzmu52iZCRE130JdM6iQsVF1fotoXAMepi3pB1AkbAVFiH9Eljkrnq+cqAc1SVq8xLXsFFykAnaSPP+u7iXAO1kq6O7Gwdlg0mA==",
+    "whitelistHash":  [
+                          "CB1CE88B495FE640",
+                          "5684C9C96025C459",
+                          "86A4F5E94286A019",
+                          "05517965DA2D67F1",
+                          "D6EB763341D09E9A"
+                      ],
+    "sig2":  "sgQ+wWOsZQTv/3B8PRwj2JBSXyVilbQQtZJv29/yx/cTTrYmhsJ6qCUQ8rabGJM0pwZ8lpg1N4trTq/9qdUUZFgk4szhu95asVKwehJCHwYiTg+0Y7pQvedcg08x0bYUFf3evF3t/cOW8N45UoyusxyCfNLxtl3Nm5ZMMEZl3jVhd1RvjDlykuN/8lc+Vlfb5Z1tAYSkIJ9ebcCJ5Gc8/xccksNRMwICvQU05lvIltMu0EXJvnOXLAjpKzr1MyJ/Mbl1lWdVKyhfNncOGPi/bKXWgrgYhQLkwok8m0DKr3L3ZipQMpIMmPXXWc4ftdtuV61zRvos9eMte/7qU8S+vA==",
+    "app":  {
+                "version":  "1.8.7-b7",
+                "url":  "https://gh-proxy.org/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b7/ClashParty-1.8.7-b7.zip",
+                "sha256":  "e4b8b876a0f7d224cb5c76379d734fe548c3635ffeccac9ac04a6b7360ad9e1f",
+                "size":  192301482,
+                "notes":  "主程序本体加入黑白名单检测（直接双击主程序也生效，含RSA验签缓存与120秒/回前台复查，解封后一键恢复）；非白名单默认72小时宽限期，超时未加白自动拦截、加白后自动清零恢复（update.conf 中 NonWhitelistPolicy / NonWhitelistGraceHours 可调）；修复副实例双击误杀主内核关系统代理、启动卡死窗口不出、孤儿mihomo残留、退出卡死、全局mihomo误杀、配置只读EPERM、设备码读取被安全软件拦截导致漂移、屏幕外窗口；包含分组测速与超时隐藏全部修复。",
+                "mandatory":  false,
+                "audience":  "all",
+                "targets":  [
+
+                            ],
+                "minFrom":  "",
+                "maxFrom":  ""
+            },
+    "blocklist":  [
+                      "4DDB-D562",
+                      "20F5-E27F"
+                  ],
+    "blocklistHash":  [
+                          "F74AC2A0E05AC7D5",
+                          "BA9B9EA2024934A9"
+                      ],
+    "android":  {
+                    "version":  "2.11.28.Meta",
+                    "versionCode":  211037,
+                    "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/android-2.11.28/ClashMeta-2.11.28-quickmode.apk",
+                    "sha256":  "dea96919c1cdf3b7e64dd77a4849e8d3ece4c7c2e250cbaa45000d23b20afdd8",
+                    "size":  48017566,
+                    "notes":  "新增安卓在线更新推送：app 启动/回前台自动检查清单 android 专区，后台下载并校验 RSA 独立签名、SHA-256 与安装包证书指纹，随后通过弹窗和系统通知一键覆盖安装（配置不丢失）；非白名单默认 72 小时宽限期，加白后清零恢复。",
+                    "mandatory":  false,
+                    "audience":  "all",
+                    "targets":  [
+
+                                ],
+                    "minFrom":  "",
+                    "maxFrom":  ""
+                },
+    "sigAndroid":  "v89PI/a6byHid+9HSpjZuMhHR8IOu1zPN0zIGMbDuonOncwFkmQ/bt+9QyQJ3fdIq/JmaJM0QIeJlZNJObjuR9/I3ZfAsT10wXsqPGIgyO2zVemQrI3Cw/SBz0v9FhlJ+fomSlHj23D8tmbKHFZPsr/lzJlFn6DGyVAx0YIKFKbvpqZCPhFTmWORZXg6tcnWD/9SnrrABe0l1oh0iyVyXNSUH4VTR+7D1JlvEeuVmFlJ9oP/9dCKYNqq1aYa5RY6jePMTE4sBBxRLyRRia9YwffGJWo9Cr2bFPLKnB4hwmnKUtikyfz6W3PcLuSz0D6dI8E6QVdB2MnWoXKx+Eq5Yg=="
 }
