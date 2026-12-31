@@ -52,14 +52,14 @@
         "version": "2.11.28.Meta",
         "versionCode": 211037,
         "url": "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/android-2.11.28/ClashMeta-2.11.28-quickmode.apk",
-        "sha256": "548175477993217a2a02924621eb49655fa78675752f17b838ae01ca3b4fe1ac",
+        "sha256": "3fee1e8711a0f47ef6e29f800563ebb28fdd27e29c85cdaa76c387a0a363aec9",
         "size": 48017566,
-        "notes": "紧急修复安装后打开立即闪退的问题（非法覆写 final onResume 导致 LinkageError）；包含安卓在线更新推送：app 启动/回前台自动检查清单 android 专区，后台下载并校验 RSA 独立签名、SHA-256 与安装包证书指纹，随后通过弹窗和系统通知一键覆盖安装（配置不丢失）；非白名单默认 72 小时宽限期，加白后清零恢复。",
+        "notes": "2.11.28 修正版：1) 修复启动闪退（非法覆写 final onResume 导致 LinkageError）；2) 修复切换规则/全局提示“服务未就绪”（修正协程 COROUTINE_SUSPENDED 判断，正确等待服务连接后调用官方 queryOverride/patchOverride）；3) 超时节点改为自动隐藏（修正超时 delay=65535/0xffff 识别），去掉界面上的“超时隐藏”开关按钮；保留启动/回前台在线更新推送与签名/SHA-256/证书指纹三重校验。",
         "mandatory": false,
         "audience": "all",
         "targets": [],
         "minFrom": "",
         "maxFrom": ""
     },
-    "sigAndroid": "TCjOaR8G7P1yrRoiC8A6/gKKmdBflAbZ/W5IY7AQFyEahNgSUSRboEDTyoep3k8jSoXBHgGAhHnGmMfObDZbnT/idKtk+QlDrRZGXkaLLtaKay/Qla2dYnnDdLvXQwyimfrUqX8ZK5EpIbnODQv52ImZ8BlN44QVpQK3eQ60fVolefQZamoI4beyP/NAxdNUIZWhHP/08bLQWbpcpzBWASj6IITZG85CIFSj9NT62vr2K3AqnzEksFShr0Su6Gxec7v01IDNBhNoiz9j63+HG7LJPs2sIH1sgwjWzExbcriyjDoV0X4fExtjiXrBHtaqWcdyNL800eXy5EQB/zYqAg=="
+    "sigAndroid": "H4W1V+qE8YgY4TiFBqCmHl1bHZOLswp920+N+jdoraa3PI1HjKHluyy4UOK8kMdzX9Dp848UPi5oZFp4Q7U2YXmubeksNji61tWGqw99c7MeJVUdw2GPPihG4Ua7trct6FijRHf32Ez5XiY1ecJNm+sgrgF51guUNV3glxnmOw+Cx5JkET2gI96jATezHIGTQ/31hl/q+c85xE45Bnp1O15VItWX6xOaQU7hZXw4Cl1B0hcm54c/ZahQsXC0ctzLOXjL4cbwkPttyEdLuZgy/+kk1lwzerT+NR2XqBUVBNfwrvCYa46MoiY9Cy0WqHNy6oxqbeOCF2Zdrwblvr6HhQ=="
 }
