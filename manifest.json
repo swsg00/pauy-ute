@@ -49,17 +49,17 @@
         "BA9B9EA2024934A9"
     ],
     "android": {
-        "version": "2.11.29.Meta",
-        "versionCode": 211038,
-        "url": "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/android-2.11.29/ClashMeta-2.11.29-quickmode.apk",
-        "sha256": "5d22a4502e53a88f8a619f05117003c1766505173c796961a2bcc75fa7494d8f",
-        "size": 48017566,
-        "notes": "2.11.29 重要修复版：1) 修复测速后超时节点不隐藏（安卓超时延迟值为 65535 而非 0），测速完成自动刷新列表并提示；2) 修复“规则/全局”切换按钮点击无效（清除错误类引用导致的 NoSuchFieldError/VerifyError），切换后校验并显示最新模式；3) 修复代理已开启却误报服务未就绪/未启动的问题，改用稳定的服务绑定等待与诊断日志；4) 提升版本号至 2.11.29（versionCode 211038），使旧版坏包可通过在线更新正常覆盖升级。",
+        "version": "2.11.30.Meta",
+        "versionCode": 211039,
+        "url": "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/android-2.11.30/ClashMeta-2.11.30-quickmode.apk",
+        "sha256": "e2eb94388bae7cb21461f1dbd06e6374fa171cf4a8e4bd6b6a9e6996e5742ffe",
+        "size": 48021662,
+        "notes": "2.11.30 体验简化版：1) 全局模式下不再需要手动给 GLOBAL 指定节点类目——GLOBAL 自动跟随“选择出口”类目与你的每次点击自动切换出口；2) 代理页签隐藏多余的 GLOBAL 分组，界面更清爽；3) 自动避开 DIRECT/REJECT 直连兜底（若 GLOBAL 落在 DIRECT 导致无网络会自动纠正到有网类目），切到全局模式后立即自动同步出口；4) 保留 2.11.29 全部修复（测速后超时节点自动隐藏并刷新、规则/全局切换稳定与防误报服务未就绪），版本号升至 2.11.30（versionCode 211039）。",
         "mandatory": false,
         "audience": "all",
         "targets": [],
         "minFrom": "",
         "maxFrom": ""
     },
-    "sigAndroid": "XA8RzQrBKdXBrW5YadOBqxAwlzM6OrwEf3GivWUv2EouXRysAMQq5u+5H68FxpA1YympKPXlFHVoZR+gsJndfiJ8fleBu5Dm4xtIyoX1WpJ1hHaHYNkKLYPMiKXBRCiua8BnkYvYDe+ZkXIKzNTA+Q6ltLJ3eh9MfAByft3qgdBNF+MRR5kXyZ2O4dYfBAimUEdwmH4rEK9xy5OGujXBolE0lGBY41IMgUUn8OzyMzPK0UF7dFG0CcD34yS7u5QeT5bogDOpe729SAeGL731XYW121+7j4bZ2MtmWSEvEKhosKG5v9sz5U2Nhg24Se/KiD5HD1BUMUeUwcHJZAYFZA=="
+    "sigAndroid": "I0lBpf7r5XK/K1sn5M+hbQc/7Mb5FRfR2Oh95K1xaadRCDEm0VjHjoe49s4uxO42I0UA42Q0qSt6Ji4GYSy2CTPq+xDZEFxlb+oytUgLhj0dmzzW1/fQ6XqXOfkBmq0zmtgCfqhN40Nv9PHAv9o1tNOqPpD3+y3pWKsYR3jqQtxgxvsRhlA7jdw0vUGb5qaEkWyWaaTynnbmeorVoIKKyQDDyX0zwzhiu7/nNeFROFdoiwq7UO0kzXjGXdzMaZ38oXXlDEX10OeQq9o4ZfqPVjitXSUfviO2HdnBxtip9x133DZtyGqnVkxUZEkjrATqtSFjkTi91x5KhgaU1SaclQ=="
 }
