@@ -49,17 +49,17 @@
         "BA9B9EA2024934A9"
     ],
     "android": {
-        "version": "2.11.28.Meta",
-        "versionCode": 211037,
-        "url": "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/android-2.11.28/ClashMeta-2.11.28-quickmode.apk",
-        "sha256": "3fee1e8711a0f47ef6e29f800563ebb28fdd27e29c85cdaa76c387a0a363aec9",
+        "version": "2.11.29.Meta",
+        "versionCode": 211038,
+        "url": "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/android-2.11.29/ClashMeta-2.11.29-quickmode.apk",
+        "sha256": "5d22a4502e53a88f8a619f05117003c1766505173c796961a2bcc75fa7494d8f",
         "size": 48017566,
-        "notes": "2.11.28 修正版：1) 修复启动闪退（非法覆写 final onResume 导致 LinkageError）；2) 修复切换规则/全局提示“服务未就绪”（修正协程 COROUTINE_SUSPENDED 判断，正确等待服务连接后调用官方 queryOverride/patchOverride）；3) 超时节点改为自动隐藏（修正超时 delay=65535/0xffff 识别），去掉界面上的“超时隐藏”开关按钮；保留启动/回前台在线更新推送与签名/SHA-256/证书指纹三重校验。",
+        "notes": "2.11.29 重要修复版：1) 修复测速后超时节点不隐藏（安卓超时延迟值为 65535 而非 0），测速完成自动刷新列表并提示；2) 修复“规则/全局”切换按钮点击无效（清除错误类引用导致的 NoSuchFieldError/VerifyError），切换后校验并显示最新模式；3) 修复代理已开启却误报服务未就绪/未启动的问题，改用稳定的服务绑定等待与诊断日志；4) 提升版本号至 2.11.29（versionCode 211038），使旧版坏包可通过在线更新正常覆盖升级。",
         "mandatory": false,
         "audience": "all",
         "targets": [],
         "minFrom": "",
         "maxFrom": ""
     },
-    "sigAndroid": "H4W1V+qE8YgY4TiFBqCmHl1bHZOLswp920+N+jdoraa3PI1HjKHluyy4UOK8kMdzX9Dp848UPi5oZFp4Q7U2YXmubeksNji61tWGqw99c7MeJVUdw2GPPihG4Ua7trct6FijRHf32Ez5XiY1ecJNm+sgrgF51guUNV3glxnmOw+Cx5JkET2gI96jATezHIGTQ/31hl/q+c85xE45Bnp1O15VItWX6xOaQU7hZXw4Cl1B0hcm54c/ZahQsXC0ctzLOXjL4cbwkPttyEdLuZgy/+kk1lwzerT+NR2XqBUVBNfwrvCYa46MoiY9Cy0WqHNy6oxqbeOCF2Zdrwblvr6HhQ=="
+    "sigAndroid": "XA8RzQrBKdXBrW5YadOBqxAwlzM6OrwEf3GivWUv2EouXRysAMQq5u+5H68FxpA1YympKPXlFHVoZR+gsJndfiJ8fleBu5Dm4xtIyoX1WpJ1hHaHYNkKLYPMiKXBRCiua8BnkYvYDe+ZkXIKzNTA+Q6ltLJ3eh9MfAByft3qgdBNF+MRR5kXyZ2O4dYfBAimUEdwmH4rEK9xy5OGujXBolE0lGBY41IMgUUn8OzyMzPK0UF7dFG0CcD34yS7u5QeT5bogDOpe729SAeGL731XYW121+7j4bZ2MtmWSEvEKhosKG5v9sz5U2Nhg24Se/KiD5HD1BUMUeUwcHJZAYFZA=="
 }
