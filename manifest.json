@@ -49,17 +49,17 @@
         "BA9B9EA2024934A9"
     ],
     "android": {
-        "version": "2.11.30.Meta",
-        "versionCode": 211039,
-        "url": "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/android-2.11.30/ClashMeta-2.11.30-quickmode.apk",
-        "sha256": "e2eb94388bae7cb21461f1dbd06e6374fa171cf4a8e4bd6b6a9e6996e5742ffe",
+        "version": "2.11.31.Meta",
+        "versionCode": 211040,
+        "url": "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/android-2.11.31/ClashMeta-2.11.31-quickmode.apk",
+        "sha256": "2172af7cc021b38674414a31162be20b0ae42a5d6440f0cbe979af6b5d393891",
         "size": 48021662,
-        "notes": "2.11.30 体验简化版：1) 全局模式下不再需要手动给 GLOBAL 指定节点类目——GLOBAL 自动跟随“选择出口”类目与你的每次点击自动切换出口；2) 代理页签隐藏多余的 GLOBAL 分组，界面更清爽；3) 自动避开 DIRECT/REJECT 直连兜底（若 GLOBAL 落在 DIRECT 导致无网络会自动纠正到有网类目），切到全局模式后立即自动同步出口；4) 保留 2.11.29 全部修复（测速后超时节点自动隐藏并刷新、规则/全局切换稳定与防误报服务未就绪），版本号升至 2.11.30（versionCode 211039）。",
+        "notes": "2.11.31 紧急修复：修复切换到全局模式后代理分组只剩 GLOBAL 的问题。全局模式现在同样显示正常的出口类目分组（不再显示多余的 GLOBAL 页签），点选类目或节点会自动把 GLOBAL 出口同步过去，无需进 GLOBAL 手动指定；保留 2.11.30/2.11.29 全部功能修复，版本号升至 2.11.31（versionCode 211040）。",
         "mandatory": false,
         "audience": "all",
         "targets": [],
         "minFrom": "",
         "maxFrom": ""
     },
-    "sigAndroid": "I0lBpf7r5XK/K1sn5M+hbQc/7Mb5FRfR2Oh95K1xaadRCDEm0VjHjoe49s4uxO42I0UA42Q0qSt6Ji4GYSy2CTPq+xDZEFxlb+oytUgLhj0dmzzW1/fQ6XqXOfkBmq0zmtgCfqhN40Nv9PHAv9o1tNOqPpD3+y3pWKsYR3jqQtxgxvsRhlA7jdw0vUGb5qaEkWyWaaTynnbmeorVoIKKyQDDyX0zwzhiu7/nNeFROFdoiwq7UO0kzXjGXdzMaZ38oXXlDEX10OeQq9o4ZfqPVjitXSUfviO2HdnBxtip9x133DZtyGqnVkxUZEkjrATqtSFjkTi91x5KhgaU1SaclQ=="
+    "sigAndroid": "lL3a2nxpm+lbmf9Ma4C+DzZBVm4HVRRdm5DhM0hVA24YQQVjerabdctjUQqeYEo9CCRWr0yEeZPJmBn8FZirR3QlJgHCQylsSFzrberfPjnacKahcaQSFLL3ykRIjfxyIj5huMLhOubor/YZJTgVtoGna4AP+x9X0eNkWTphC5RvvTF8vJ2UBHDxjnh3n7vopVle9x6wZYhVDQjn+/gzvh3bKOd8JVJGBBY0DTbDw3ZhrKCUeHhjeQ9U96skrY7nNvkrTH2ZwwH1B4O4Ta/LvOQweI94Scuos/YFHGHIFV+2jOnT9W4+xD0pFOSocoTO0PVVvEhEHok4EaDhaLQjOg=="
 }
