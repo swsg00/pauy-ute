@@ -1,65 +1,71 @@
 {
-    "schema": 1,
-    "whitelist": [
-        "CC13-643A",
-        "93CA-4F5D",
-        "2645-619E",
-        "AC6C-133A",
-        "9A60-C0B5"
-    ],
-    "config": {
-        "version": "2026-12-18-5",
-        "url": "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/2026-12-18-5/config-2026-12-18-5.zip",
-        "sha256": "d8fcc1ba25018d36a4a3da668203627e3dbed23ad106ff10fa01c3e7bef43aa7",
-        "size": 3557,
-        "notes": "配置包补全 data/profile.yaml（修复中文编码），内置配置缺失时可自动从服务器恢复",
-        "mandatory": false,
-        "audience": "all",
-        "targets": [],
-        "minFrom": "",
-        "maxFrom": ""
-    },
-    "sig": "pDcmY56RoCheMoiFhulCkxtKZDtjB4Cjqnu2JtIpWvrfi8Or3DDxWVh7HDLbJVFw8Qf1MMBEH6R9kKEQJLRXpi6Cr6sANFMnKoTglG9kO7/MWRxXYSlnalIhBvNM3/YqqfxDIIQpn5DRNewsifezElYsxizpgQeZMreew2vu/N6S5pPPcF/IVZBaP2S6KTZ9VxCBIoQSUXuPHM27NxspTRvSd5bOv0V88DZd9aOXWS/QojtimCeZzmu52iZCRE130JdM6iQsVF1fotoXAMepi3pB1AkbAVFiH9Eljkrnq+cqAc1SVq8xLXsFFykAnaSPP+u7iXAO1kq6O7Gwdlg0mA==",
-    "whitelistHash": [
-        "CB1CE88B495FE640",
-        "5684C9C96025C459",
-        "86A4F5E94286A019",
-        "05517965DA2D67F1",
-        "D6EB763341D09E9A"
-    ],
-    "sig2": "sgQ+wWOsZQTv/3B8PRwj2JBSXyVilbQQtZJv29/yx/cTTrYmhsJ6qCUQ8rabGJM0pwZ8lpg1N4trTq/9qdUUZFgk4szhu95asVKwehJCHwYiTg+0Y7pQvedcg08x0bYUFf3evF3t/cOW8N45UoyusxyCfNLxtl3Nm5ZMMEZl3jVhd1RvjDlykuN/8lc+Vlfb5Z1tAYSkIJ9ebcCJ5Gc8/xccksNRMwICvQU05lvIltMu0EXJvnOXLAjpKzr1MyJ/Mbl1lWdVKyhfNncOGPi/bKXWgrgYhQLkwok8m0DKr3L3ZipQMpIMmPXXWc4ftdtuV61zRvos9eMte/7qU8S+vA==",
-    "app": {
-        "version": "1.8.7-b7",
-        "url": "https://gh-proxy.org/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b7/ClashParty-1.8.7-b7.zip",
-        "sha256": "e4b8b876a0f7d224cb5c76379d734fe548c3635ffeccac9ac04a6b7360ad9e1f",
-        "size": 192301482,
-        "notes": "主程序本体加入黑白名单检测（直接双击主程序也生效，含RSA验签缓存与120秒/回前台复查，解封后一键恢复）；非白名单默认72小时宽限期，超时未加白自动拦截、加白后自动清零恢复（update.conf 中 NonWhitelistPolicy / NonWhitelistGraceHours 可调）；修复副实例双击误杀主内核关系统代理、启动卡死窗口不出、孤儿mihomo残留、退出卡死、全局mihomo误杀、配置只读EPERM、设备码读取被安全软件拦截导致漂移、屏幕外窗口；包含分组测速与超时隐藏全部修复。",
-        "mandatory": false,
-        "audience": "all",
-        "targets": [],
-        "minFrom": "",
-        "maxFrom": ""
-    },
-    "blocklist": [
-        "4DDB-D562",
-        "20F5-E27F"
-    ],
-    "blocklistHash": [
-        "F74AC2A0E05AC7D5",
-        "BA9B9EA2024934A9"
-    ],
-    "android": {
-        "version": "2.11.31.Meta",
-        "versionCode": 211040,
-        "url": "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/android-2.11.31/ClashMeta-2.11.31-quickmode.apk",
-        "sha256": "2172af7cc021b38674414a31162be20b0ae42a5d6440f0cbe979af6b5d393891",
-        "size": 48021662,
-        "notes": "2.11.31 紧急修复：修复切换到全局模式后代理分组只剩 GLOBAL 的问题。全局模式现在同样显示正常的出口类目分组（不再显示多余的 GLOBAL 页签），点选类目或节点会自动把 GLOBAL 出口同步过去，无需进 GLOBAL 手动指定；保留 2.11.30/2.11.29 全部功能修复，版本号升至 2.11.31（versionCode 211040）。",
-        "mandatory": false,
-        "audience": "all",
-        "targets": [],
-        "minFrom": "",
-        "maxFrom": ""
-    },
-    "sigAndroid": "lL3a2nxpm+lbmf9Ma4C+DzZBVm4HVRRdm5DhM0hVA24YQQVjerabdctjUQqeYEo9CCRWr0yEeZPJmBn8FZirR3QlJgHCQylsSFzrberfPjnacKahcaQSFLL3ykRIjfxyIj5huMLhOubor/YZJTgVtoGna4AP+x9X0eNkWTphC5RvvTF8vJ2UBHDxjnh3n7vopVle9x6wZYhVDQjn+/gzvh3bKOd8JVJGBBY0DTbDw3ZhrKCUeHhjeQ9U96skrY7nNvkrTH2ZwwH1B4O4Ta/LvOQweI94Scuos/YFHGHIFV+2jOnT9W4+xD0pFOSocoTO0PVVvEhEHok4EaDhaLQjOg=="
+    "schema":  1,
+    "whitelist":  [
+                      "CC13-643A",
+                      "93CA-4F5D",
+                      "2645-619E",
+                      "AC6C-133A",
+                      "2A36-A4D5"
+                  ],
+    "config":  {
+                   "version":  "2026-12-18-5",
+                   "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/2026-12-18-5/config-2026-12-18-5.zip",
+                   "sha256":  "d8fcc1ba25018d36a4a3da668203627e3dbed23ad106ff10fa01c3e7bef43aa7",
+                   "size":  3557,
+                   "notes":  "配置包补全 data/profile.yaml（修复中文编码），内置配置缺失时可自动从服务器恢复",
+                   "mandatory":  false,
+                   "audience":  "all",
+                   "targets":  [
+
+                               ],
+                   "minFrom":  "",
+                   "maxFrom":  ""
+               },
+    "sig":  "inb71rlNeFZx84CqnHVbHJVF8+OECyqtGZ0PP4ZajQtYofmMNyyG7hckvBoGXDT11ygHTJrcsj1ael+tMb6rKWwH9Q7k1HFt4fpSp7Jbq5g/8Ipa1FsCTheq8K11X2UQ87gT3kty6WNQwnbGA36a4nPgTmHFguAfZvGduRkVXlG0XFyJEURDHbEaSWajx43xNHbmxNRxAP2of6LkmfowzxZ7VcSqpeQPrYOGzYIGvzU7a/D55OYetH4gXxrQt8CEW1+8bwQnZkzTqUgTjIIM/8opxG4MDdEb6QhLmz3CxHdMDo+T7R249esAoOMOpt+ERu5Lgz0oz6RzVqd1A/CZzA==",
+    "whitelistHash":  [
+                          "CB1CE88B495FE640",
+                          "5684C9C96025C459",
+                          "86A4F5E94286A019",
+                          "05517965DA2D67F1",
+                          "16374163E4A1BB71"
+                      ],
+    "sig2":  "XglG3Zflma+tWuEcU7aqWvLPBDLtDpWIf25AJ3706tQht25HI5eN6rngss8glqZAyeb1F7Gf8uINCkdF1f8DIA6SpVORnpYTyGAi77kesa24MZ6USDd+ILvIF3+6mxpUI2VBvK8O7C9xgEVoAWirsnxpQELbcTm6dZkHV6svxsMp+RZqh19AwAiYmhDsynbiMXSSwXQE764OZdCyTVl2qhS9GnORLlU5w+dAgQdcubWAzexB0cBjet3pOfpqgb84kdyy4/ht9HvoMKp87c6yzH3suEimgFkERoFEDtqhBzS+0zpgsMMa5DHlaBZyPy6gE+/rvUDlvJb5AJMUyE3WLw==",
+    "app":  {
+                "version":  "1.8.7-b7",
+                "url":  "https://gh-proxy.org/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b7/ClashParty-1.8.7-b7.zip",
+                "sha256":  "e4b8b876a0f7d224cb5c76379d734fe548c3635ffeccac9ac04a6b7360ad9e1f",
+                "size":  192301482,
+                "notes":  "主程序本体加入黑白名单检测（直接双击主程序也生效，含RSA验签缓存与120秒/回前台复查，解封后一键恢复）；非白名单默认72小时宽限期，超时未加白自动拦截、加白后自动清零恢复（update.conf 中 NonWhitelistPolicy / NonWhitelistGraceHours 可调）；修复副实例双击误杀主内核关系统代理、启动卡死窗口不出、孤儿mihomo残留、退出卡死、全局mihomo误杀、配置只读EPERM、设备码读取被安全软件拦截导致漂移、屏幕外窗口；包含分组测速与超时隐藏全部修复。",
+                "mandatory":  false,
+                "audience":  "all",
+                "targets":  [
+
+                            ],
+                "minFrom":  "",
+                "maxFrom":  ""
+            },
+    "blocklist":  [
+                      "4DDB-D562",
+                      "20F5-E27F"
+                  ],
+    "blocklistHash":  [
+                          "F74AC2A0E05AC7D5",
+                          "BA9B9EA2024934A9"
+                      ],
+    "android":  {
+                    "version":  "2.11.31.Meta",
+                    "versionCode":  211040,
+                    "url":  "https://gh-proxy.com/https://github.com/swsg00/pauy-ute/releases/download/android-2.11.31/ClashMeta-2.11.31-quickmode.apk",
+                    "sha256":  "2172af7cc021b38674414a31162be20b0ae42a5d6440f0cbe979af6b5d393891",
+                    "size":  48021662,
+                    "notes":  "2.11.31 紧急修复：修复切换到全局模式后代理分组只剩 GLOBAL 的问题。全局模式现在同样显示正常的出口类目分组（不再显示多余的 GLOBAL 页签），点选类目或节点会自动把 GLOBAL 出口同步过去，无需进 GLOBAL 手动指定；保留 2.11.30/2.11.29 全部功能修复，版本号升至 2.11.31（versionCode 211040）。",
+                    "mandatory":  false,
+                    "audience":  "all",
+                    "targets":  [
+
+                                ],
+                    "minFrom":  "",
+                    "maxFrom":  ""
+                },
+    "sigAndroid":  "lL3a2nxpm+lbmf9Ma4C+DzZBVm4HVRRdm5DhM0hVA24YQQVjerabdctjUQqeYEo9CCRWr0yEeZPJmBn8FZirR3QlJgHCQylsSFzrberfPjnacKahcaQSFLL3ykRIjfxyIj5huMLhOubor/YZJTgVtoGna4AP+x9X0eNkWTphC5RvvTF8vJ2UBHDxjnh3n7vopVle9x6wZYhVDQjn+/gzvh3bKOd8JVJGBBY0DTbDw3ZhrKCUeHhjeQ9U96skrY7nNvkrTH2ZwwH1B4O4Ta/LvOQweI94Scuos/YFHGHIFV+2jOnT9W4+xD0pFOSocoTO0PVVvEhEHok4EaDhaLQjOg=="
 }
