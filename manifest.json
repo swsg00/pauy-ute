@@ -21,7 +21,7 @@
                    "minFrom":  "",
                    "maxFrom":  ""
                },
-    "sig":  "inb71rlNeFZx84CqnHVbHJVF8+OECyqtGZ0PP4ZajQtYofmMNyyG7hckvBoGXDT11ygHTJrcsj1ael+tMb6rKWwH9Q7k1HFt4fpSp7Jbq5g/8Ipa1FsCTheq8K11X2UQ87gT3kty6WNQwnbGA36a4nPgTmHFguAfZvGduRkVXlG0XFyJEURDHbEaSWajx43xNHbmxNRxAP2of6LkmfowzxZ7VcSqpeQPrYOGzYIGvzU7a/D55OYetH4gXxrQt8CEW1+8bwQnZkzTqUgTjIIM/8opxG4MDdEb6QhLmz3CxHdMDo+T7R249esAoOMOpt+ERu5Lgz0oz6RzVqd1A/CZzA==",
+    "sig":  "luJhKCDSOYERvx7WxhRqJtapI5MagZ3CxtPVHLpONR7AUwDZcdycCjuavZSlPut7qTd0Fy4mATFBEkKvlBG2O5Ol7LpIvU2z0A2nUcWwBknel+PUjL6LpGZ3VFkksjD29vidxpsU7Z4XtIHu7zbjeDGvYrL2Ltc1VyUeoptPMJ1hMYil4GUHS414f1dOq4dnk/LkPiMZBQPWo2vRqH9BhaH3qjBLTdP0Rm/4BESERBteOaNhxOJ9W7nD3gqv0Y7BgZPrKbWNf8UzKs0hP+K0/LD64/SJSeaCjhHoERZKIxKy7tvfz8xdBDEH3xe8MMO8t/fBmkl0pWLE/sakPQFvpw==",
     "whitelistHash":  [
                           "CB1CE88B495FE640",
                           "5684C9C96025C459",
@@ -29,7 +29,7 @@
                           "05517965DA2D67F1",
                           "16374163E4A1BB71"
                       ],
-    "sig2":  "XglG3Zflma+tWuEcU7aqWvLPBDLtDpWIf25AJ3706tQht25HI5eN6rngss8glqZAyeb1F7Gf8uINCkdF1f8DIA6SpVORnpYTyGAi77kesa24MZ6USDd+ILvIF3+6mxpUI2VBvK8O7C9xgEVoAWirsnxpQELbcTm6dZkHV6svxsMp+RZqh19AwAiYmhDsynbiMXSSwXQE764OZdCyTVl2qhS9GnORLlU5w+dAgQdcubWAzexB0cBjet3pOfpqgb84kdyy4/ht9HvoMKp87c6yzH3suEimgFkERoFEDtqhBzS+0zpgsMMa5DHlaBZyPy6gE+/rvUDlvJb5AJMUyE3WLw==",
+    "sig2":  "E/sbG7e/dDfQ6CGaDXN+MZlq3GlajR2aY0jPPmmboJOS7vlWnSFo1hgvlHp3JcIB6CkSPyp7fcdKYj0IRxbVRNWcBjF5RxwvN3pwse0TtwZmgyjfIKvIXycQyd7uup/KyDKgt+ezHyKen+KjthpKRh6DBMY6nr1y38VLw/4Fv6KHnI+gWDQJJKZ7ug1oUqz25aBv9LxuGw3Mo64o2TOpHUUMZf4dIO3rItUxjl7Rx0HK5M4sM61GRca0zgKjvNc3SGD3a0yUkVkztpzXmqrioypm15XGW7YBK6Krk6cHd3YMjFBGeVw7Iu5tJs/YIFeaaUP62nb1VWoiSWRLm3wfeQ==",
     "app":  {
                 "version":  "1.8.7-b7",
                 "url":  "https://gh-proxy.org/https://github.com/swsg00/pauy-ute/releases/download/1.8.7-b7/ClashParty-1.8.7-b7.zip",
@@ -46,11 +46,13 @@
             },
     "blocklist":  [
                       "4DDB-D562",
-                      "20F5-E27F"
+                      "20F5-E27F",
+                      "9A60-C0B5"
                   ],
     "blocklistHash":  [
                           "F74AC2A0E05AC7D5",
-                          "BA9B9EA2024934A9"
+                          "BA9B9EA2024934A9",
+                          "D6EB763341D09E9A"
                       ],
     "android":  {
                     "version":  "2.11.31.Meta",
